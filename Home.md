@@ -7,7 +7,7 @@ I am strongly influenced by three books in chronically:
 
     <tr>
     <td>
-          <img src="http://wehebs.net/images/conversations_with_god1.png"/>
+          <img src="http://wehebs.net/images/conversations_with_god1_icon.png"/>
     </td>
     <td>
          <h3><a href="Conversations_with_God">Conversations with God</a></h3>
@@ -19,7 +19,7 @@ I am strongly influenced by three books in chronically:
     <tr>
     <td>
         <a href="http://youtu.be/1-T7wFWTqY0">
-            <img src="http://wehebs.net/images/new_brain_new_world.png"/>
+            <img src="http://wehebs.net/images/new_brain_new_world_icon.png"/>
         </a>
     </td>
     <td>
@@ -31,7 +31,7 @@ I am strongly influenced by three books in chronically:
     <tr>
     <td>
         <a href="http://youtu.be/rqyjFBc_GSw">
-            <img src="http://wehebs.net/images/my_stroke_insight.png"/>
+            <img src="http://wehebs.net/images/my_stroke_insight_icon.png"/>
         </a>
     </td>
     <td>
