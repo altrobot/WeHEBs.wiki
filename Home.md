@@ -2,7 +2,7 @@
 Welcome to the WeHEBs wiki!
 I believe that we have souls, and my soul can be realized through the right hemisphere of my brain.
 
-I am strong influenced by three books in chronically:
+I am strongly influenced by three books in chronically:
 <table>
 
     <tr>
