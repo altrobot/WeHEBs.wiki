@@ -30,12 +30,12 @@ I am strong influenced by three books in chronically:
 
     <tr>
     <td>
-        <a href="my_stroke_insight">
+        <a href="http://youtu.be/1-T7wFWTqY0">
             <img src="http://wehebs.net/images/my_stroke_insight.png"/>
         </a>
     </td>
     <td>
-         <h3><a href="my_stroke_insight">My Stroke of Insight</a></h3>
+         <h3><a href="http://youtu.be/1-T7wFWTqY0">My Stroke of Insight</a></h3>
          <p>This book made me confirm that what I believe is true.</p>
     </td>
     </tr>
