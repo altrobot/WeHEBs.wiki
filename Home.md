@@ -22,4 +22,4 @@ I am strong influenced by three books in the order of encountering:
             <img src="https://github.com/numenta/nupic/wiki/images/icons/building-nupic.png"/>
         </a>
     </td>
-
+ </table>
