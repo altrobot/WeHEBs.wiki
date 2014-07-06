@@ -3,3 +3,4 @@
   * [New Brain New World](https://github.com/altrobot/WeHEBs/wiki/New-Brain-New-World)
   * [My Stroke of Insight](https://github.com/altrobot/WeHEBs/wiki/My-Stroke-Insight)
   * [Why Brain](https://github.com/altrobot/WeHEBs/wiki/Why-Brain)
+* [Developing Brain](https://github.com/altrobot/WeHEBs/wiki/Developing-Brain)
