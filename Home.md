@@ -18,13 +18,13 @@ I am strong influenced by three books in chronically:
 
     <tr>
     <td>
-        <a href="New_brain_new_world">
+        <a href="http://youtu.be/rqyjFBc_GSw">
             <img src="http://wehebs.net/images/new_brain_new_world.png"/>
         </a>
     </td>
     <td>
-         <h3><a href="New_brain_new_world">New Brain New World</a></h3>
-         <p>This book made me realize that the peace is on our brain.</p>
+         <h3><a href="http://youtu.be/rqyjFBc_GSw">New Brain New World</a></h3>
+         <p>This book made me realize that the peace is on our brain. I made a review video in Korean. Click the above link to watch it (sorry it is written in Korean.)</p>
     </td>
     </tr>
 
@@ -36,7 +36,7 @@ I am strong influenced by three books in chronically:
     </td>
     <td>
          <h3><a href="http://youtu.be/1-T7wFWTqY0">My Stroke of Insight</a></h3>
-         <p>This book made me confirm that what I believe is true.</p>
+         <p>This book made me confirm that what I believe is true. I made a review video in Korean. Click the above link to watch it (sorry it is written in Korean.)</p>
     </td>
     </tr>
 
