@@ -7,11 +7,11 @@ I am strongly influenced by three books in the order of encountering:
 
     <tr>
     <td>
-          <a href=Conversations_with_God>
+          <a href=Conversations-with-God>
           <img src="http://wehebs.net/images/conversations_with_god1_icon.png"/>
     </td>
     <td>
-         <h3><a href="Conversations_with_God">Conversations with God</a></h3>
+         <h3><a href="Conversations-with-God">Conversations with God</a></h3>
          <p>The books showed me the way to follow my feeling, my soul. The book 3 introduces how the highly evolved beings (HEBs) live. The HEBs are my motivation to create this website. Click the above link to know more about the HEBs' lives.</p>
 
     </td>
