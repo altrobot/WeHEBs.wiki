@@ -7,6 +7,7 @@ I am strongly influenced by three books in chronically:
 
     <tr>
     <td>
+          <a href=Conversations_with_God>
           <img src="http://wehebs.net/images/conversations_with_god1_icon.png"/>
     </td>
     <td>
