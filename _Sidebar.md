@@ -4,3 +4,5 @@
   * [My Stroke of Insight](https://github.com/altrobot/WeHEBs/wiki/My-Stroke-Insight)
   * [Why Brain](https://github.com/altrobot/WeHEBs/wiki/Why-Brain)
 * [Developing Brain](https://github.com/altrobot/WeHEBs/wiki/Developing-Brain)
+  * [Brain Information](https://github.com/altrobot/WeHEBs/wiki/Brain-Information)
+  * [Massage Brain](https://github.com/altrobot/WeHEBs/wiki/Massage-Brain)
