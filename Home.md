@@ -7,7 +7,7 @@ I am strong influenced by three books in chronically:
 
     <tr>
     <td>
-          <img src="https://github.com/altrobot/WeHEBs/blob/gh-pages/images/Conversations_with_God1.png"/>
+          <img src="http://wehebs.net/images/Conversations_with_God1.png"/>
     </td>
     <td>
          <h3><a href="Conversations_with_God">Conversations with God</a></h3>
@@ -19,7 +19,7 @@ I am strong influenced by three books in chronically:
     <tr>
     <td>
         <a href="New_brain_new_world">
-            <img src="https://github.com/altrobot/WeHEBs/blob/gh-pages/images/Conversations_with_God1.png"/>
+            <img src="http://wehebs.net/images/Conversations_with_God1.png"/>
         </a>
     </td>
     <td>
