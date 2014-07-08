@@ -15,5 +15,8 @@ Very young children literally "live in time" before gaining an awareness of its 
 One day to an eleven-year-old would be approximately 1/4,000 of their life, while one day to a 55-year-old would be approximately 1/20,000 of their life. This helps to explain why a random day may therefore appear longer for a young child than for an adult.[44] If time perception is based solely on a person's age, then the following four periods in life would appear to be quantitatively equal: age 5 to 10 (1x), age 10 to 20 (2x), age 20 to 40 (4x), age 40 to 80 (8x).
 
 The common explanation is that most external and internal experiences are new for young children while most experiences are repetitive for adults. Children have to be extremely engaged (i.e., dedicate many neural resources or much brain power) in the present moment because they must constantly reconfigure their mental models of the world to assimilate it and properly behave within it. On the contrary, adults may fall into mental habits and external routines that they rarely step outside of. When an adult frequently experiences this overstimulation of the same stimuli, their brain renders it "invisible" because the brain has already sufficiently and effectively mapped those stimuli; this phenomenon is known as neural adaptation. Thus, the brain will record less densely rich memories during these frequent periods of disengagement from the present moment.[45] Consequently, the subjective perception of time often passes by at a faster rate with age.
-visitors' counter
+
+# visitors' counter
 http://whos.amung.us/showcase/
+
+http://www.kafalas.com/Logtime.html
