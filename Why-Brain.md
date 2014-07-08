@@ -6,3 +6,6 @@ http://www.gangjungsa.com/bizdemo2906/menu3/menu3.php?com_board_basic=read_form&
 http://www.uwyo.edu/aadland/research/timecompression.pdf
 
 Peter Mangan 
+
+visitors' counter
+http://whos.amung.us/showcase/
