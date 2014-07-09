@@ -27,7 +27,10 @@ Understanding of time during aging: the result of age-related dopaminergic chang
 
 # graph. regression
 http://www.peterhancock.ucf.edu/Downloads/ref_pubs/Hancock%202010%20b.pdf
-
+Participant age versus difference between perceived and actuarial life span expectation for males and females, Study 1. The 
+dotted line represents the regression for female participants and is described by the equation y = –.03(age in months) + 7.76. The solid line 
+represents the regression for male participants and is described by the equation y = –.03(age in months) + 7.58. These are not statistically 
+different.
 # ref
 http://www.kafalas.com/Logtime.html
 
