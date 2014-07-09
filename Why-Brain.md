@@ -21,6 +21,8 @@ http://www.newscientist.com/article/mg15220571.700-why-time-flies-in-old-age.htm
 
 http://www.nytimes.com/1998/03/24/science/running-late-researchers-blame-aging-brain.html?pagewanted=all&src=pm
 
+Graph: ''How Time Flies'' Researchers set out to test the popular hypotheses that time seems to go faster as people age and when they are busy. They asked three groups of people, divided by age, to estimate when three minutes were up. In one part, the subjects counted the seconds; in the other, they stayed busy performing a task similar to sorting mail. Here are the average times that actually elapsed. Counting the time Age 19-24 -- 3 MINUTES, 3 SECONDS Age 45-50 -- 3 MINUTES, 16 SECONDS Age 60-70 -- 3 MINUTES, 40 SECONDS While performing a task Age 19-24 -- 3 MINUTES, 46 SECONDS Age 45-50 -- 4 MINUTES, 3 SECONDS Age 60-70 -- 4 MINUTES, 46 SECONDS
+
 # ref
 http://www.kafalas.com/Logtime.html
 
