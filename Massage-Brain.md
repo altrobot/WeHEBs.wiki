@@ -21,3 +21,6 @@ if the question is shown in the left panel, the answer should be based on not th
 if the question is shown in the right panel, the answer should be based on not the word but the color
 
 - http://www.pnas.org/content/105/9/3221.full
+
+Temporal for listview
+ - http://www.learn2crack.com/2013/10/android-custom-listview-images-text-example.html
