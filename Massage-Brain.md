@@ -34,3 +34,6 @@ Temporal for listview
 
 - share button
 http://code.tutsplus.com/tutorials/android-sdk-implement-a-share-intent--mobile-8433
+
+ - take a snapshot
+http://androidresearch.wordpress.com/2013/01/06/taking-a-screenshot-of-current-activity-in-android/
