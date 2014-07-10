@@ -12,10 +12,12 @@ On screen, a certain color appears. The use should press Left if the color belon
 
 
 # Ref.
-http://en.sommer-sommer.com/braintest/
+- http://en.sommer-sommer.com/braintest/
 
 It is good to give the balance of the both brains like the above ref.
 
 - color question: the name of color is given in different color,
 if the question is shown in the left panel, the answer should be based on not the color but the word.
 if the question is shown in the right panel, the answer should be based on not the word but the color
+
+- http://www.pnas.org/content/105/9/3221.full
