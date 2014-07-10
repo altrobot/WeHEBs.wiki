@@ -24,3 +24,9 @@ if the question is shown in the right panel, the answer should be based on not t
 
 Temporal for listview
  - http://www.learn2crack.com/2013/10/android-custom-listview-images-text-example.html
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@android:style/Theme.NoTitleBar.Fullscreen" >
