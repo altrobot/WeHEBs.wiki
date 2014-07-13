@@ -5,6 +5,7 @@ The following statements are based on the Conversations with God Book 3.
  - We are all One.
  - There's enough.
  - There's Nothing We Have To Do.
+
 # HEBs Language
 - Feelings: Feelings are the language of the soul. It is the purpose of communication in a society of HEBs to know each other in truth. A HEB cannot, and could never, understand your human concept called "lying."
 
