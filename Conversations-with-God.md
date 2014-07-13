@@ -5,8 +5,12 @@ The following statements are based on the Conversations with God Book 3.
  - We are all One.
  - There's enough.
  - There's Nothing We Have To Do.
+# HEBs Language
+- Feelings: Feelings are the language of the soul. It is the purpose of communication in a society of HEBs to know each other in truth. A HEB cannot, and could never, understand your human concept called "lying."
 
 # Society of HEBs 
+- HEBs cannot hide their feelings and emotions. They read the frequency from other HEBs that is sending their feelings. HEBs can feel what other HEBs think and experience. They use "Telepathy" rather than oral speaking.
+ 
 -  HEBs share everything with everyone. All the natural resources of their world, of their environment, are divided equally, and distributed to everyone. A HEB feels "enriched" by sharing everything freely, without needing to "profit". Indeed, this feeling is the profit.
 - No evolved being would attack anyone.Finally, the highly evolved being understands that she and her attackers are One. She sees the attackers as a wounded part of her Self. Her function in that circumstance is to heal all wounds, so that the All In One can again 
 know itself as it really is. Giving away all that she has would be like giving yourself an aspirin.
