@@ -1,7 +1,7 @@
 # HEBs
 HEBs are short for Highly Evolved Beings.
 The following statements are based on the Conversations with God Book 3.
-Their basic Principles are:
+- Their basic Principles are:
 - We are all One.
 - There's enough.
 - There's Nothing We Have To Do.
