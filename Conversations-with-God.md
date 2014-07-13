@@ -24,3 +24,4 @@ elders.
 
 # Can Humans become HEBs?
  - Book says "observe, observe, and observe fully, then you will accelerate the process of beingness. 
+ - Personally, I feel we humans are already HEBs. Yet, the soul of HEBs is sleeping in the right hemisphere of our brains. 
