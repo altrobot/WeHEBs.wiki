@@ -21,3 +21,6 @@ know itself as it really is. Giving away all that she has would be like giving y
 elders.
 - * In what you would call "school" (actually, best translated as "learning time"),offspring set their own "curriculum," choosing which skills they would like to acquire, rather than being told what they are going to have to learn. Motivation is thus at its highest level, and life skills are acquired quickly, easily, and joyfully.
 - In highly evolved societies there is neither "marriage" nor "business"—nor, for that matter, any of the artificial social constructions you have created to hold your society together.
+
+# Can Humans become HEBs?
+ - Book says "observe, observe, and observe fully, then you will accelerate the process of beingness. 
