@@ -4,7 +4,16 @@ The following statements are based on the Conversations with God Book 3.
 
 
 # Society of HEBs 
+- Their basic Principles are:
+1. We are all One.
+2. There's enough.
+3. There's Nothing We Have To Do.
 -  HEBs share everything with everyone. All the natural resources of their world, of their environment, are divided equally, and distributed to everyone. A HEB feels "enriched" by sharing everything freely, without needing to "profit". Indeed, this feeling is the profit.
 - No evolved being would attack anyone.Finally, the highly evolved being understands that she and her attackers are One. She sees the attackers as a wounded part of her Self. Her function in that circumstance is to heal all wounds, so that the All In One can again 
 know itself as it really is. Giving away all that she has would be like giving yourself an aspirin.
 - HEBs do not possess, HEBs caress. That is, they hold, embrace, love, and care for things, but they do not own them.
+-  A HEB never worries—and wouldn't even understand the human concept of "worry" or "stress." Neither would a HEB "hate," or feel "rage," or "jealousy," or panic. Therefore, the HEB does not produce biochemical reactions within her own body that eat away at it and destroy it.
+- The physical, social, and spiritual needs of the children are met by the entire community, with education and values offered by the 
+elders.
+- * In what you would call "school" (actually, best translated as "learning time"),offspring set their own "curriculum," choosing which skills they would like to acquire, rather than being told what they are going to have to learn. Motivation is thus at its highest level, and life skills are acquired quickly, easily, and joyfully.
+- In highly evolved societies there is neither "marriage" nor "business"—nor, for that matter, any of the artificial social constructions you have created to hold your society together.
