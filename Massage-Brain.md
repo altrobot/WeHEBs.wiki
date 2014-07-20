@@ -1,5 +1,5 @@
 # Brain Clock
-- Time Perception: Studies of human time perception show that age-related changes in the nervous system alter one's sense of time; it really does seem to move more quickly with age.
+- Time Perception: Studies of human time perception show that age-related changes in the nervous system alter one's sense of time; it really does seem to move more quickly with age. For more details, read the [The New York Times Article](http://www.nytimes.com/1998/03/24/science/running-late-researchers-blame-aging-brain.html?pagewanted=all&src=pm).
  
 # Toggle Left and Right
 
