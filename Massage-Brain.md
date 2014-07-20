@@ -1,5 +1,6 @@
 # Brain Clock
-
+- Time Perception: Studies of human time perception show that age-related changes in the nervous system alter one's sense of time; it really does seem to move more quickly with age.
+ 
 # Toggle Left and Right
 
  - Optical Illusion: Two different scenes in a drawing
