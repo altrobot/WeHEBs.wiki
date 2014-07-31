@@ -1,4 +1,6 @@
 # Brain Sense
+- You can install the [Brain Sense App](https://play.google.com/store/apps/details?id=net.wehebs.brainsense).
+
 - Time Perception: Studies of human time perception show that age-related changes in the nervous system alter one's sense of time; it really does seem to move more quickly with age. For more details, read the [The New York Times Article](http://www.nytimes.com/1998/03/24/science/running-late-researchers-blame-aging-brain.html?pagewanted=all&src=pm) and [Prof. Mangan's web page](http://jan.ucc.nau.edu/pm46/vita.html).
 - The equation of time perception with age: 
 ```
