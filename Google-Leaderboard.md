@@ -47,7 +47,7 @@ You need to implement codes to use the Leaderboard.
 <string name="app_id">1234567890</string>
 <string name="number_guesses_leaderboard">abcdefg1234567</string>
 ```
-* Add the following in the Manifest.xml
+* Add the following in the AndroidManifest.xml
 ```
 <application>
    ...
@@ -59,8 +59,9 @@ You need to implement codes to use the Leaderboard.
      android:name="com.google.android.gms.version"
      android:value="@integer/google_play_services_version" />
 </application>
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+<uses-permission android:name="android.permission.INTERNET"/>
 ```
-
 # Good References
 Here are the best references that I found:
 * [tutsplus](http://code.tutsplus.com/tutorials/google-play-game-services-leaderboards--cms-20700)
