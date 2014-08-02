@@ -1,6 +1,6 @@
 * What is the Google Leaderboard?
 Google Game Play provides you with the fancy leaderboard as shown below:
-<p align="center"
+<p align="center">
   <img src="http://wehebs.net/images/leaderboard_1.png" width="300px" />
   <img src="http://wehebs.net/images/BrainSense_screen6.png" width="300px" />
 </p>
