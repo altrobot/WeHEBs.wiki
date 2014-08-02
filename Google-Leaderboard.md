@@ -10,4 +10,6 @@ Therefore, I personally post this about how to use the "New" Google Leaderboard 
 Here are the best references that I found:
 * [tutsplus](http://code.tutsplus.com/tutorials/google-play-game-services-leaderboards--cms-20700)
 
-# Fir
+***
+
+# First
