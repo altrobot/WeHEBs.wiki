@@ -21,6 +21,9 @@ You have to use the same certificate file for the same application.
 * When you cannot create client ID due to the different SHA1. Refer to [this article](http://stackoverflow.com/questions/24977171/unable-to-create-android-client-id-in-app-engine-dev-console)
 I had the same problem and created a new client ID with the right SHA1 key that I used at first releasing my app.
 
+# Good Luck To You
+If you liked my tutorial? then try my [Brain Sense](https://play.google.com/store/apps/details?id=net.wehebs.brainsense).
+
 # References
 * [Google Developer](http://developer.android.com/tools/publishing/app-signing.html)
 * [Korean Page](http://pu1027.tistory.com/29)
