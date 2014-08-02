@@ -122,7 +122,7 @@ private void loadScoreOfLeaderBoard()
 	}
      }
    });
-	}
+}
 
 private boolean isScoreResultValid(final Leaderboards.LoadPlayerScoreResult scoreResult)
 {
