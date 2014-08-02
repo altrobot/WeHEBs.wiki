@@ -119,9 +119,9 @@ private void loadScoreOfLeaderBoard()
         else
         {
           user_best_= Long.MAX_VALUE;
-	}
-     }
-   });
+        }
+      }
+    });
 }
 
 private boolean isScoreResultValid(final Leaderboards.LoadPlayerScoreResult scoreResult)
@@ -129,7 +129,7 @@ private boolean isScoreResultValid(final Leaderboards.LoadPlayerScoreResult scor
   return scoreResult != null && GamesStatusCodes.STATUS_OK == scoreResult.getStatus().getStatusCode() && scoreResult.getScore() != null;
 }
 ```
-You have to replace the **R.string.leaderboard** with yours.
+You have to replace the **R.string.leaderboard** with yours and **user_best_**, too.
 
 # Good References
 Here are the best references that I found:
