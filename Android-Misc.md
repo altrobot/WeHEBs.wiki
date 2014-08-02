@@ -16,7 +16,7 @@ http://code.tutsplus.com/tutorials/android-sdk-implement-a-share-intent--mobile-
 * Taking a Snapshot
 http://androidresearch.wordpress.com/2013/01/06/taking-a-screenshot-of-current-activity-in-android/
 
-* Image centering
+* Centering Image
 ```
 <p align="center">
   <img src="http://wehebs.net/images/BrainSense_screen6.png" width="300px" />
