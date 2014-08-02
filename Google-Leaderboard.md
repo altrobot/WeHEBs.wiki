@@ -35,9 +35,31 @@ You need to import two libraries for your target application:
 * goole-play-service-lib. Copy the "<your path>adt\sdk\extras\google\google_play_services" to where you want (but not the same workspace where your target application exists.). Import the copied library and set this as a library by checking "Is Library" checkbox in Properties->Android->Library.
 * BaseGameUtils. Import the library and set this as a library. Also, this library should add the reference of "google-play-service-lib".
 
-> After importing the BaseGameUtils, You need to replace the BaseGameUtils/GameHelper.java with the one in the Answer.
-> There will be three projects in the Eclipse Project Explorer: your target app, BaseGameUtils, google-play-services-lib.
+**After importing the BaseGameUtils, You need to replace the BaseGameUtils/GameHelper.java with the one in the Answer.**
+There will be three projects in the Eclipse Project Explorer: your target app, BaseGameUtils, google-play-services-lib.
 The BaseGameUtils might be included as "main" but it is okay.
+
+# Second Step: Coding
+You need to implement codes to use the Leaderboard.
+### Setting up XML files
+* Creat a res/values/ids.xml and add the following two strings:
+```
+<string name="app_id">1234567890</string>
+<string name="number_guesses_leaderboard">abcdefg1234567</string>
+```
+* Add the following in the Manifest.xml
+```
+<application>
+   ...
+   </activity>
+   <meta-data
+     android:name="com.google.android.gms.games.APP_ID"
+     android:value="@string/app_id" />
+   <meta-data
+     android:name="com.google.android.gms.version"
+     android:value="@integer/google_play_services_version" />
+</application>
+```
 
 # Good References
 Here are the best references that I found:
