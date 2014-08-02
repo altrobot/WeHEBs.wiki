@@ -47,7 +47,7 @@ You need to implement codes to use the Leaderboard.
 <string name="app_id">1234567890</string>
 <string name="number_guesses_leaderboard">abcdefg1234567</string>
 ```
-* Add the following in the AndroidManifest.xml
+* Add the following in the AndroidManifest.xml: 
 ```
 <application>
    ...
@@ -62,6 +62,51 @@ You need to implement codes to use the Leaderboard.
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
 <uses-permission android:name="android.permission.INTERNET"/>
 ```
+* Add a "Sign-in" Button in your layout file (for me res/layout/activity_main.xml)
+```
+<com.google.android.gms.common.SignInButton
+ android:id="@+id/sign_in_button"
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content" />
+```
+
+### Setting up Java files
+* Change the class to derive in your main activity class:
+```
+public class MainActivity extends BaseGameActivity 
+```
+* Prepare to respond to clicks on the sign in/ button in `onCreate`
+```
+findViewById(R.id.sign_in_button).setOnClickListener(this);
+```
+
+* Add the onClickListener
+```
+signin_.setOnClickListener( new OnClickListener()
+{
+  @Override
+  public void onClick( View _view )
+  {
+    // google account sign in
+    beginUserInitiatedSignIn();
+  }
+} );
+```
+leaderboard_.setOnClickListener( new OnClickListener()
+{
+  @Override
+  public void onClick( View _view )
+  {
+    // login check
+    // if not logged in, log in first
+   if( !getApiClient().isConnected() )
+   {
+     beginUserInitiatedSignIn();
+     return;							
+   }
+}
+```
+
 # Good References
 Here are the best references that I found:
 * [tutsplus](http://code.tutsplus.com/tutorials/google-play-game-services-leaderboards--cms-20700)
