@@ -16,6 +16,10 @@ keytool -exportcert -alias Brain\ Sense -keystore BrainSense
 Right click on your project on Eclipse. Android Tools->Export signed application package.
 You have to use the same certificate file for the same application.
 
+# Troubleshootings
+* When you cannot create client ID due to the different SHA1. Refer to [this article](http://stackoverflow.com/questions/24977171/unable-to-create-android-client-id-in-app-engine-dev-console)
+I had the same problem and created a new client ID with the right SHA1 key that I used at first releasing my app.
+
 # References
 * [Google Developer](http://developer.android.com/tools/publishing/app-signing.html)
 * [Korean Page](http://pu1027.tistory.com/29)
