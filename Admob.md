@@ -1,5 +1,5 @@
 Inserting AD using [Admob](http://admob.com) has been changed. They say Google Mobile App SDK under v6.4.1 will not be used from August 1, 2014.
-The basic tutorial to insert AD into your app is shown in [Google Develop](https://developers.google.com/mobile-ads-sdk/docs/admob/fundamentals?hl=en)
+The basic tutorial to insert AD into your app is shown in [Google Developer](https://developers.google.com/mobile-ads-sdk/docs/admob/fundamentals?hl=en)
 
 This tutorial is written on 1 August, 2014.
 There are two methods to implement the above: coding in java file and adding stuff in xml file.
