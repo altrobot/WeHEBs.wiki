@@ -8,14 +8,15 @@ Google Game Play provides you with the fancy leaderboard as shown below:
    </table>
 </div>
 
-[[link_test|http://wehebs.net/images/leaderboard_1.png]]
-
+<style type='text/css'>
 IMG.displayed {
     display: block;
     height:200px;
     width:200px;
     margin-left: auto;
     margin-right: auto }
+</style>
+
 <IMG class="displayed" src="http://wehebs.net/images/leaderboard_1.png" >
 
 # Good Reference
