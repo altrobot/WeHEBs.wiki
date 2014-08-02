@@ -10,9 +10,10 @@ Therefore, I personally post this about how to use the "New" Google Leaderboard 
 ## Registering Google Developer Console
 You need to create a google checkout account. Do the followings: 
 * Log in [Google Developer Console](https://play.google.com/apps/publish/)
-* Click on the "Edit profile" link.
-* Select "Setup a Merchant Account at Google Checkout."
-This will take you to the Google Checkout site to sign up as a Merchant; you'll need to have information about your business handy to complete this step. Learn more about the requirements to be a Google Checkout Merchant.
+* Follow the process. It would be no problem. To register as a developer, we need to pay $25 per year.
+* Upload your app. You might want to see how to release your app. Check [here](
+## 
+
 
 # Good References
 Here are the best references that I found:
