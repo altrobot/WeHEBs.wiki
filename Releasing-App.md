@@ -11,3 +11,12 @@ e.g. I put space for an alias for the key. It caused a trouble in Windows. You c
 keytool -exportcert -alias <alias> -keystore <certificate file>
 keytool -exportcert -alias Brain\ Sense -keystore BrainSense
 ```
+
+* Export your app with certificate key
+Right click on your project on Eclipse. Android Tools->Export signed application package.
+You have to use the same certificate file for the same application.
+
+# References
+* [Google Developer](http://developer.android.com/tools/publishing/app-signing.html)
+* [Korean Page](http://pu1027.tistory.com/29)
+* [Tutorial](http://www.srccodes.com/p/article/23/build-android-application-package-file-apk-using-eclipse-ide-and-android-development-tools-adt-plugin)
