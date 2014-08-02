@@ -99,9 +99,37 @@ By default, the app will automatically attempt to sign-in three times. **You nee
 getGameHelper().setMaxAutoSignInAttempts(0);
 ```
 
-*** Useful APIs of Google Services
-* Sign-in Check: you can check whether the user account is signed in with the following API `getApiClient().isConnected()`
-* 
+### Useful APIs of Google Services
+* Sign-in Check: you can check whether the user account is signed in with `getApiClient().isConnected()`
+* Load the user's leaderboard score:
+```
+private void loadScoreOfLeaderBoard()
+{
+  Games.Leaderboards.loadCurrentPlayerLeaderboardScore( getApiClient(), getString(R.string.leaderboard), 
+    LeaderboardVariant.TIME_SPAN_ALL_TIME, LeaderboardVariant.COLLECTION_PUBLIC)
+    .setResultCallback( new ResultCallback<Leaderboards.LoadPlayerScoreResult>()
+    {
+      @Override
+      public void onResult(final Leaderboards.LoadPlayerScoreResult scoreResult)
+      {
+        if( isScoreResultValid( scoreResult ) )
+        {
+          user_best_= scoreResult.getScore().getRawScore();
+        }
+        else
+        {
+          user_best_= Long.MAX_VALUE;
+	}
+     }
+   });
+	}
+
+private boolean isScoreResultValid(final Leaderboards.LoadPlayerScoreResult scoreResult)
+{
+  return scoreResult != null && GamesStatusCodes.STATUS_OK == scoreResult.getStatus().getStatusCode() && scoreResult.getScore() != null;
+}
+```
+You have to replace the **R.string.leaderboard** with yours.
 
 # Good References
 Here are the best references that I found:
