@@ -5,7 +5,6 @@ This tutorial is written on 1 August, 2014.
 There are two methods to implement the above: coding in java file and adding stuff in xml file.
 I prefer the second, adding stuff in xml file.
 
-# First Step
 * Add the following in the layout xml file with your YOUR_AD_UNIT_ID:
 ```
 <com.google.android.gms.ads.AdView android:id="@+id/adView"
@@ -63,7 +62,7 @@ protected void onDestroy()
   super.onDestroy();
 }
 ```
-* Add the following `<activity androi:` in the AndroidManiefest.xml
+* Add the following `<activity androi:` and set permissions in the AndroidManiefest.xml
 ```
 ...
 </activity>
@@ -71,6 +70,8 @@ protected void onDestroy()
   android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"/>
 ...
 </application>
+ <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+ <uses-permission android:name="android.permission.INTERNET"/>
 ```
 
 # Troubleshootings
