@@ -22,3 +22,6 @@ http://androidresearch.wordpress.com/2013/01/06/taking-a-screenshot-of-current-a
   <img src="http://wehebs.net/images/BrainSense_screen6.png" width="300px" />
 </p>
 ```
+
+# Good Luck To You
+If you liked my tutorial? then try my [Brain Sense](https://play.google.com/store/apps/details?id=net.wehebs.brainsense).
