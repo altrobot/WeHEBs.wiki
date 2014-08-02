@@ -39,6 +39,7 @@ You need to import two libraries for your target application:
 **After importing the BaseGameUtils, You need to replace the BaseGameUtils/GameHelper.java with the one in the Answer.**
 There will be three projects in the Eclipse Project Explorer: your target app, BaseGameUtils, google-play-services-lib.
 The BaseGameUtils might be included as "main" but it is okay.
+* Build target for BaseGameUtils and google-play-service-lib. The build target for these libraries can be set Properties -> Android -> Project Build Target. **The target is not necessary to be the minimum SDK version.** When I set the target to the minimun SDK version (for me, 2.3) then something that I forgot did not work.
 
 # Second Step: Coding
 You need to implement codes to use the Leaderboard.
