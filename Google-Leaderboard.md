@@ -15,9 +15,22 @@ You need to create a google checkout account. Do the followings:
 * Upload your app. You might want to see how to release your app. Check [here](https://github.com/altrobot/WeHEBs/wiki/Releasing-App).
 
 ### Setting up Google Game Service 
-You need to create a Google Game for your app, which can be created in the Game Service Tab in the left tap of Google Developer Console. What you should do to use the Leaderboard is to create more than five "Achievements" even though you will not service the achievements (This might be my misunderstanding.)
+You need to create a Google Game for your app, which can be created in the Game Service Tab in the left tap of Google Developer Console. Refer to the official [tutorial](https://developers.google.com/games/services/console/enabling?)
+What you should do to use the Leaderboard is to create more than five "Achievements" even though you will not service the achievements (This might be my misunderstanding.)
 Here is a good reference for this process: [tuts+](http://code.tutsplus.com/tutorials/google-play-game-services-achievements--cms-20591)
  * Create a Leaderboard following this good [tutorial](http://code.tutsplus.com/tutorials/google-play-game-services-leaderboards--cms-20700)
+
+### Setting up Libraries for the Leaderboard in Eclipse
+Th difficulty that I had is to set up the libraries to use the leaderboard that I created.
+You need the following two libraries to set up:
+* BaseGameUtils: Not mendatory, but it provides you with APIs to use google game service.
+* google-play-service-lib
+
+The [official link](https://github.com/playgameservices/android-basic-samples) to load the BaseGameUtils is not working on Eclipse this time around. There is no "eclipse_compat/libraries/BaseGameUtils" in the repository.
+While surfing the Internet, I found these links for the question and answer:
+* [Question](http://stackoverflow.com/questions/23849001/basegameutils-googleapiclient-apioptions-cannot-be-resolved-to-a-type)
+* [Answer](https://gist.github.com/EmmanuelVinas/ef09a35bcc805ba6deb3)
+You need to import the BaseGameUtils as a library and replace the BaseGameUtils/GameHelper.java with the one in the Answer.
 
 # Good References
 Here are the best references that I found:
