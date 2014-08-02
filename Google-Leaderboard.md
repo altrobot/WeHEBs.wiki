@@ -93,30 +93,15 @@ signin_.setOnClickListener( new OnClickListener()
   }
 } );
 ```
-By default, the app will automatically attempt to sign-in three times. You need to add the following code in `onCreaet` not to automatically sign in when starting your app:
+By default, the app will automatically attempt to sign-in three times. **You need to add the following code in `onCreaet` not to automatically sign in when starting your app**:
 ```
 // reset the auto sign-in
 getGameHelper().setMaxAutoSignInAttempts(0);
 ```
 
-
-
-
-```
-leaderboard_.setOnClickListener( new OnClickListener()
-{
-  @Override
-  public void onClick( View _view )
-  {
-    // login check
-    // if not logged in, log in first
-   if( !getApiClient().isConnected() )
-   {
-     beginUserInitiatedSignIn();
-     return;							
-   }
-}
-```
+*** Useful APIs of Google Services
+* Sign-in Check: you can check whether the user account is signed in with the following API `getApiClient().isConnected()`
+* 
 
 # Good References
 Here are the best references that I found:
