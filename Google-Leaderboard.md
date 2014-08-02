@@ -1,7 +1,11 @@
 # Intro
 Google Game Play provides you with the fancy leaderboard as shown below:
 <div>
-<img src="http://wehebs.net/images/leaderboard_1.png"  width="200px" align="middle" />
+   <table width="100%" height="100%" align="center" valign="center">
+   <tr><td>
+      <img src="http://wehebs.net/images/leaderboard_1.png" />
+   </td></tr>
+   </table>
 </div>
 
 # Good Reference
