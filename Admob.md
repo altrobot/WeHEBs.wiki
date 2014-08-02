@@ -1,5 +1,28 @@
 Inserting AD using [Admob](http://admob.com) has been changed. They say Google Mobile App SDK under v6.4.1 will not be used from August 1, 2014.
+The basic tutorial to insert AD into your app is shown in [Google Develop](https://developers.google.com/mobile-ads-sdk/docs/admob/fundamentals?hl=en)
 
 This tutorial is written on 1 August, 2014.
+There are two methods to implement the above: coding in java file and adding stuff in xml file.
+I prefer the second, adding stuff in xml file.
 
 # First Step
+* Add the following in the layout xml file with your YOUR_AD_UNIT_ID:
+```
+<com.google.android.gms.ads.AdView android:id="@+id/adView"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:layout_gravity="bottom"
+ads:adUnitId="<YOUR_AD_UNIT_ID>"
+ads:adSize="BANNER" />
+```
+You need to replace the <YOUR_AD_UNIT_ID> with your ad unit id, which starts "ca-app-pub-xxxxxxxxxxx" where you can find in your admob account site.
+
+* Add the following in your source file:
+```
+import com.google.android.gms.ads.*;
+ad_view_= (AdView)this.findViewById(R.id.adView);
+AdRequest adRequest= new AdRequest.Builder()
+//        .addTestDevice("<YOUR_TEST_DEVICE>")
+    	   .build();
+ad_view_.loadAd(adRequest);
+```
