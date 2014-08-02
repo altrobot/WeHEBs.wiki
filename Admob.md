@@ -78,3 +78,6 @@ protected void onDestroy()
 * **Error string types not allowed at android:configChanges in manifest file**
 screenSize & smallestScreenSize attributes are not available in android SDK 10. They are been introduced in API level 13.
 Refer to [this Q&A](http://stackoverflow.com/questions/11208729/error-string-types-not-allowed-at-androidconfigchanges-in-manifest-file).
+
+# Good Luck To You
+If you liked my tutorial? then try my [Brain Sense](https://play.google.com/store/apps/details?id=net.wehebs.brainsense).
