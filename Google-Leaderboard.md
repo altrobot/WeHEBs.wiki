@@ -1,8 +1,7 @@
 * What is the Google Leaderboard?
 Google Game Play provides you with the fancy leaderboard as shown below:
-<p align="center">
   <img src="http://wehebs.net/images/leaderboard_1.png" width="300px" />
-</p>
+  <img src="http://wehebs.net/images/BrainSense_screen6.png" width="300px" />
 Recently, the way to use the Google Leaderboard has been changed. Thus several tutorials that can be found in the Intenet are not helpful.
 Therefore, I personally post this about how to use the "New" Google Leaderboard based on successful experience on my [Brain Sense](https://play.google.com/store/apps/details?id=net.wehebs.brainsense).
 
@@ -140,6 +139,9 @@ private boolean isScoreResultValid(final Leaderboards.LoadPlayerScoreResult scor
 }
 ```
 You have to replace the **R.string.leaderboard** with yours and **user_best_**, too.
+
+# Trouble Shooting
+* The message "The application is incorrectly configured. ..."
 
 **Good Luck To You**
 
