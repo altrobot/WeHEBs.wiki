@@ -20,6 +20,7 @@ You need to replace the <YOUR_AD_UNIT_ID> with your ad unit id, which starts "ca
 * Add the following in your source file:
 ```
 import com.google.android.gms.ads.*;
+AdView ad_view_;
 ad_view_= (AdView)this.findViewById(R.id.adView);
 AdRequest adRequest= new AdRequest.Builder()
 //        .addTestDevice("<YOUR_TEST_DEVICE>")
@@ -30,4 +31,44 @@ You can find your device ID in LogCat after you add the code above.
 Simply filter the messages with "Ad" then you will find the following message:
 ```
 Use AdRequest.Builder.addTestDevice("<XXXXXXXXXXXXXXXXXXXXXXXXX>") to get test ads on this device.
+```
+* Add the codes shown 
+```
+@Override
+public void onResume()
+{
+  super.onResume();
+  if( ad_view_ != null )
+  {
+    ad_view_.resume();
+  }
+}
+@Override
+public void onPause()
+{
+  if( ad_view_ != null )
+  {
+    ad_view_.pause();
+  }
+  super.onPause();
+}
+@Override
+protected void onDestroy()
+{
+  // Destroy the AdView.
+  if( ad_view_ != null )
+  {
+    ad_view_.destroy();
+  }
+  super.onDestroy();
+}
+```
+* Add the following `<activity androi:` in the AndroidManiefest.xml
+```
+...
+</activity>
+<activity android:name="com.google.android.gms.ads.AdActivity"
+  android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"/>
+...
+</application>
 ```
