@@ -77,6 +77,7 @@ public class MainActivity extends BaseGameActivity
 ```
 * Prepare to respond to clicks on the sign in/ button in `onCreate`
 ```
+SignInButton signin_= (SignInButton)findViewById(R.id.sign_in_button);
 findViewById(R.id.sign_in_button).setOnClickListener(this);
 ```
 
@@ -106,7 +107,11 @@ leaderboard_.setOnClickListener( new OnClickListener()
    }
 }
 ```
-
+By default, the app will automatically attempt to sign-in three times. You need to add the following code in `onCreaet` not to automatically sign in when starting your app:
+```
+// reset the auto sign-in
+getGameHelper().setMaxAutoSignInAttempts(0);
+```
 # Good References
 Here are the best references that I found:
 * [tutsplus](http://code.tutsplus.com/tutorials/google-play-game-services-leaderboards--cms-20700)
