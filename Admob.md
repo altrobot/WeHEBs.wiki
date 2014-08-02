@@ -26,3 +26,8 @@ AdRequest adRequest= new AdRequest.Builder()
     	   .build();
 ad_view_.loadAd(adRequest);
 ```
+You can find your device ID in LogCat after you add the code above.
+Simply filter the messages with "Ad" then you will find the following message:
+```
+Use AdRequest.Builder.addTestDevice("<XXXXXXXXXXXXXXXXXXXXXXXXX>") to get test ads on this device.
+```
