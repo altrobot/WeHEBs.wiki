@@ -2,7 +2,7 @@
 Google Game Play provides you with the fancy leaderboard as shown below:
 
 <p align="center">
-  <img src="http://wehebs.net/images/leaderboard_1.png" width="200px" />
+  <img src="http://wehebs.net/images/leaderboard_1.png" width="300px" />
 </p>
 
 # Good Reference
