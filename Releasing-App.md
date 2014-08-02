@@ -2,6 +2,7 @@
 # SHA1 fingerprint
 * Check SHA1 for debugging
 Eclipse -> Windows -> Preferences -> Android -> Build
+
 You can find your SHA1 fingerprint for debugging, which should be different from the releasing one.
 * You can use "keytool" executable to extract the SHA1 key from a certificate file.
 In Windows, "keytool" is located in `C:\Program Files\Java\jdk1.7.0_51\bin\keytool.exe`
