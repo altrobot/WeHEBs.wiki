@@ -145,7 +145,7 @@ You have to replace the **R.string.leaderboard** with yours and **user_best_**, 
 # Trouble Shooting
 * The message "The application is incorrectly configured. ...": In my case, this message showed up because of wrong client ID. I tried several time to create new client IDs but the created ID disappeared instantly after refreshing.
 The reason for my case is that I used the wrong **SHA1 key** when making a releasing version of my app. **You have to use the same SHA1 key when you first created the releasing version of your app. Refer to [this article](http://android-developers.blogspot.kr/2011/06/things-that-cannot-change.html).
-In order to check the SHA1 key of your app, please refer to [Releasing App](http://wehebs.net/wiki/Releasing-App)
+In order to check the SHA1 key of your app, please refer to [Releasing App](https://github.com/altrobot/WeHEBs/wiki/Releasing-App)
 
 **Good Luck To You**
 
