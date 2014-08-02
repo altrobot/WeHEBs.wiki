@@ -150,6 +150,7 @@ In order to check the SHA1 key of your app, please refer to [Releasing App](http
 * **Jar Mismatch Found 2 versions of android-support-v4.jar in the dependency list** Refer to [this Q&A](http://stackoverflow.com/questions/12045568/jar-mismatch-found-2-versions-of-android-support-v4-jar-in-the-dependency-list)
 
 ### **Good Luck To You**
+If you liked my tutorial? then try my [Brain Sense](https://play.google.com/store/apps/details?id=net.wehebs.brainsense).
 
 # Good References
 Here are the best references that I found:
