@@ -44,10 +44,10 @@ The BaseGameUtils might be included as "main" but it is okay.
 # Second Step: Coding
 You need to implement codes to use the Leaderboard.
 ### Setting up XML files
-* Creat a res/values/ids.xml and add the following two strings:
+* Creat a res/values/ids.xml and add the following two strings for your settings:
 ```
-<string name="app_id">1234567890</string>
-<string name="number_guesses_leaderboard">abcdefg1234567</string>
+<string name="app_id">YOUR_APP_ID</string>
+<string name="number_guesses_leaderboard">YOUR_LEADERBOARD_ID</string>
 ```
 * Add the following in the AndroidManifest.xml: 
 ```
