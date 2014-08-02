@@ -31,11 +31,13 @@ While surfing the Internet, I found these links for the question and answer:
 * [Question](http://stackoverflow.com/questions/23849001/basegameutils-googleapiclient-apioptions-cannot-be-resolved-to-a-type)
 * [Answer](https://gist.github.com/EmmanuelVinas/ef09a35bcc805ba6deb3)
 
-You need to import two libraries:
+You need to import two libraries for your target application:
 * goole-play-service-lib. Copy the "<your path>adt\sdk\extras\google\google_play_services" to where you want (but not the same workspace where your target application exists.). Import the copied library and set this as a library by checking "Is Library" checkbox in Properties->Android->Library.
 * BaseGameUtils. Import the library and set this as a library. Also, this library should add the reference of "google-play-service-lib".
 
-After importing the BaseGameUtils, You need to replace the BaseGameUtils/GameHelper.java with the one in the Answer.
+> After importing the BaseGameUtils, You need to replace the BaseGameUtils/GameHelper.java with the one in the Answer.
+> There will be three projects in the Eclipse Project Explorer: your target app, BaseGameUtils, google-play-services-lib.
+The BaseGameUtils might be included as "main" but it is okay.
 
 # Good References
 Here are the best references that I found:
