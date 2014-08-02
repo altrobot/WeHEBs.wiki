@@ -11,8 +11,12 @@ Therefore, I personally post this about how to use the "New" Google Leaderboard 
 You need to create a google checkout account. Do the followings: 
 * Log in [Google Developer Console](https://play.google.com/apps/publish/)
 * Follow the process. It would be no problem. To register as a developer, we need to pay $25 per year.
-* Upload your app. You might want to see how to release your app. Check [here](
-## 
+* Prepare stuff to fill in the ...
+* Upload your app. You might want to see how to release your app. Check [here](https://github.com/altrobot/WeHEBs/wiki/Releasing-App).
+
+## Setting up Google Game Service 
+You need to create a Google Game for your app, which can be created in the Game Service Tab in the left tap of Google Developer Console. What you should do to use the Leaderboard is to create more than five "Achievements" even though you will not service the achievements (This might be my misunderstanding.)
+Here is a good reference for this process: [tuts+](http://code.tutsplus.com/tutorials/google-play-game-services-achievements--cms-20591)
 
 
 # Good References
