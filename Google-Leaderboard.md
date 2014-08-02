@@ -93,6 +93,16 @@ signin_.setOnClickListener( new OnClickListener()
   }
 } );
 ```
+By default, the app will automatically attempt to sign-in three times. You need to add the following code in `onCreaet` not to automatically sign in when starting your app:
+```
+// reset the auto sign-in
+getGameHelper().setMaxAutoSignInAttempts(0);
+```
+
+
+
+
+```
 leaderboard_.setOnClickListener( new OnClickListener()
 {
   @Override
@@ -107,11 +117,7 @@ leaderboard_.setOnClickListener( new OnClickListener()
    }
 }
 ```
-By default, the app will automatically attempt to sign-in three times. You need to add the following code in `onCreaet` not to automatically sign in when starting your app:
-```
-// reset the auto sign-in
-getGameHelper().setMaxAutoSignInAttempts(0);
-```
+
 # Good References
 Here are the best references that I found:
 * [tutsplus](http://code.tutsplus.com/tutorials/google-play-game-services-leaderboards--cms-20700)
