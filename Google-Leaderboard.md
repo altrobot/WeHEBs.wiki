@@ -141,7 +141,7 @@ private boolean isScoreResultValid(final Leaderboards.LoadPlayerScoreResult scor
 ```
 You have to replace the **R.string.leaderboard** with yours and **user_best_**, too.
 
-** Good Luck To You **
+**Good Luck To You**
 
 # Good References
 Here are the best references that I found:
