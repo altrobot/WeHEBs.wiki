@@ -98,6 +98,16 @@ By default, the app will automatically attempt to sign-in three times. **You nee
 // reset the auto sign-in
 getGameHelper().setMaxAutoSignInAttempts(0);
 ```
+* Submit the score to the leaderboard
+```
+Games.Leaderboards.submitScore( getApiClient(), getString(R.string.leaderboard), accuracy_ );
+```
+* Access the leaderboard with the request code
+```
+final int BOARD_REQUEST_CODE= 1;
+startActivityForResult(Games.Leaderboards.getLeaderboardIntent(
+       		        getApiClient(), getString(R.string.leaderboard)), BOARD_REQUEST_CODE );
+```
 
 ### Useful APIs of Google Services
 * Sign-in Check: you can check whether the user account is signed in with `getApiClient().isConnected()`
