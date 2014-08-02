@@ -147,7 +147,8 @@ You have to replace the **R.string.leaderboard** with yours and **user_best_**, 
 The reason for my case is that I used the wrong **SHA1 key** when making a releasing version of my app. **You have to use the same SHA1 key when you first created the releasing version of your app. Refer to [this article](http://android-developers.blogspot.kr/2011/06/things-that-cannot-change.html).
 In order to check the SHA1 key of your app, please refer to [Releasing App](https://github.com/altrobot/WeHEBs/wiki/Releasing-App)
 * **Jar Mismatch Found 2 versions of android-support-v4.jar in the dependency list** Refer to [this Q&A](http://stackoverflow.com/questions/12045568/jar-mismatch-found-2-versions-of-android-support-v4-jar-in-the-dependency-list)
-**Good Luck To You**
+
+### **Good Luck To You**
 
 # Good References
 Here are the best references that I found:
