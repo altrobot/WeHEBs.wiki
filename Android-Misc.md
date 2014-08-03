@@ -23,9 +23,10 @@ http://androidresearch.wordpress.com/2013/01/06/taking-a-screenshot-of-current-a
 </p>
 ```
 
-# Good Luck To You
-If you liked my tutorial? then try my [Brain Sense](https://play.google.com/store/apps/details?id=net.wehebs.brainsense).
-
 * SMART_BANNER
 Error Message: not enough space to show ads .. ...
 It is because the layout margins are not enough. Check your layout margins if there are margins.
+
+# Good Luck To You
+If you liked my tutorial? then try my [Brain Sense](https://play.google.com/store/apps/details?id=net.wehebs.brainsense).
+
