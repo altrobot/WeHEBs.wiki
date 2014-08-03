@@ -9,6 +9,10 @@
   android:label="@string/app_name"
   android:theme="@android:style/Theme.NoTitleBar.Fullscreen" >
 ```
+* Options Menu Disappearing
+Due to the Full Screen mode, if you set the `android:targetSdkVersion` to more than 10, the option menu will not be displayed. Therefore there is no way to access the menu. 
+There are a few ways to hack this problem. The one I used is to remove the `android:targetSdkVersion`. I cannot guarantee that this works without any problem. 
+Please refer to [this Q&A](http://stackoverflow.com/questions/12531174/android-action-bar-menu-not-showing-when-target-sdk-version-is-greater-than-10).
 
 * Sharing via
 http://code.tutsplus.com/tutorials/android-sdk-implement-a-share-intent--mobile-8433
