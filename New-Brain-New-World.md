@@ -7,6 +7,7 @@ He has been researching the relationships between brain and spiritual phenomena,
 * Chip Implant
 * ECoG: Electro-Corticography
 * EEG: Electro-Encephalography
+
 There are a few commercial devices to simply measure brain activities such as [Emotiv EPOC or Insight](http://emotiv.com), [NeuroSky](http://neurosky.com/), and [Mindflex](http://mindflexgames.com/). These devices are not for accurately measuring the brain activities but for interfacing between a brain and a computer.
 I have the EPOC and the Mindflex, but they are not good enough to really interface my brain to a computer.
 * fMRI: functional Magnetic Resonance Imaging
