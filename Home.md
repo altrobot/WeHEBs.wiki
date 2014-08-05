@@ -22,11 +22,10 @@ I am strongly influenced by three books in the order of encountering:
         <a href="http://youtu.be/1-T7wFWTqY0">
             <img src="http://wehebs.net/images/new_brain_new_world_icon.png"/>
         </a>
-        <p>Video</p>
     </td>
     <td>
-         <h3><a href="http://youtu.be/1-T7wFWTqY0">New Brain New World</a></h3>
-         <p>This book made me realize that the peace is on our brains. I made a review video in Korean. Click the above link to watch it (sorry it is written in Korean.)</p>
+         <h3><a href=New-Brain-New-World">New Brain New World</a></h3>
+         <p>This book made me realize that the peace is on our brains. I made a review video in Korean. Click the left image to watch it (sorry it is written in Korean.)</p>
     </td>
     </tr>
 
@@ -37,8 +36,8 @@ I am strongly influenced by three books in the order of encountering:
         </a>
     </td>
     <td>
-         <h3><a href="http://youtu.be/rqyjFBc_GSw">My Stroke of Insight</a></h3>
-         <p>This book made me confirm that what I believe is true. I made a review video in Korean. Click the above link to watch it (sorry it is written in Korean.)</p>
+         <h3><a href="Stroke-Insight">My Stroke of Insight</a></h3>
+         <p>This book made me confirm that what I believe is true. I made a review video in Korean. Click the left image to watch it (sorry it is written in Korean.)</p>
     </td>
     </tr>
 
