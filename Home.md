@@ -24,7 +24,7 @@ I am strongly influenced by three books in the order of encountering:
         </a>
     </td>
     <td>
-         <h3><a href=New-Brain-New-World">New Brain New World</a></h3>
+         <h3><a href=New-Brain-New-World>New Brain New World</a></h3>
          <p>This book made me realize that the peace is on our brains. I made a review video in Korean. Click the left image to watch it (sorry it is written in Korean.)</p>
     </td>
     </tr>
@@ -36,7 +36,7 @@ I am strongly influenced by three books in the order of encountering:
         </a>
     </td>
     <td>
-         <h3><a href="Stroke-Insight">My Stroke of Insight</a></h3>
+         <h3><a href=Stroke-Insight>My Stroke of Insight</a></h3>
          <p>This book made me confirm that what I believe is true. I made a review video in Korean. Click the left image to watch it (sorry it is written in Korean.)</p>
     </td>
     </tr>
