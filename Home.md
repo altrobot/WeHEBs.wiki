@@ -25,7 +25,7 @@ I am strongly influenced by three books in the order of encountering:
     </td>
     <td>
          <h3><a href="http://youtu.be/1-T7wFWTqY0">New Brain New World</a></h3>
-         <p>This book made me realize that the peace is on our brain. I made a review video in Korean. Click the above link to watch it (sorry it is written in Korean.)</p>
+         <p>This book made me realize that the peace is on our brains. I made a review video in Korean. Click the above link to watch it (sorry it is written in Korean.)</p>
     </td>
     </tr>
 
