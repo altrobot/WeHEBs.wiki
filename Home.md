@@ -22,6 +22,7 @@ I am strongly influenced by three books in the order of encountering:
         <a href="http://youtu.be/1-T7wFWTqY0">
             <img src="http://wehebs.net/images/new_brain_new_world_icon.png"/>
         </a>
+        <p>Video</p>
     </td>
     <td>
          <h3><a href="http://youtu.be/1-T7wFWTqY0">New Brain New World</a></h3>
