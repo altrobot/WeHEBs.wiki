@@ -1,3 +1,5 @@
+[![](http://img.youtube.com/vi/0V7BSiTOj94/0.jpg)](http://www.youtube.com/watch?v=0V7BSiTOj94)
+
 Inserting AD using [Admob](http://admob.com) has been changed. They say Google Mobile App SDK under v6.4.1 will not be used from August 31, 2014.
 The basic tutorial to insert AD into your app is shown in [Google Developer](https://developers.google.com/mobile-ads-sdk/docs/admob/fundamentals?hl=en)
 
