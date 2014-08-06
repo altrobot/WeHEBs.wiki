@@ -11,5 +11,7 @@ The altruism here is a relative term. I seldom act altruistically. I simply try 
 But it is a big leap for me and maybe for people.
 I've always dreamed the world where people are altruistic, and no fight, no war, no poorness.
 In one hand, the solution is very simple that we all become altruistic since we have capability. On the other hand, most people think that the solution is too ideal to be realized.   
+I will keep realizing the world by simply doing what I can do.
+Introducing my anecdote to the public is a part of the things!
 
 ### Revert the Think-Speak-Act process 
