@@ -1,4 +1,4 @@
-### 노무현
+### 노무현( Roh, Moo-Hyun)
 * 17대 대한민국 대통령 ( The Former President of Republic of Korea)
 
 ### 일화
