@@ -1,3 +1,6 @@
+### Video Tutorial (Click the image below)
+[![](http://img.youtube.com/vi/R_lD5b8iyAU/0.jpg)](http://www.youtube.com/watch?v=R_lD5b8iyAU)
+
 * What is the Google Leaderboard?
 Google Game Play provides you with the fancy leaderboard as shown below:
 <p align="center">
