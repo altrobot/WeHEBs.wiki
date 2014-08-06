@@ -1,4 +1,4 @@
-# HEBs
+### HEBs
 HEBs are short for Highly Evolved Beings.
 The following statements are based on the Conversations with God Book 3.
 - Their basic Principles are:
@@ -6,10 +6,10 @@ The following statements are based on the Conversations with God Book 3.
  - There's enough.
  - There's Nothing We Have To Do.
 
-# HEBs Language
+### HEBs Language
 - Feelings: Feelings are the language of the soul. It is the purpose of communication in a society of HEBs to know each other in truth. A HEB cannot, and could never, understand your human concept called "lying."
 
-# Society of HEBs 
+### Society of HEBs 
 - HEBs cannot hide their feelings and emotions. They read the frequency from other HEBs that is sending their feelings. HEBs can feel what other HEBs think and experience. They use "Telepathy" rather than oral speaking.
  
 -  HEBs share everything with everyone. All the natural resources of their world, of their environment, are divided equally, and distributed to everyone. A HEB feels "enriched" by sharing everything freely, without needing to "profit". Indeed, this feeling is the profit.
@@ -22,7 +22,7 @@ elders.
 - * In what you would call `school` (actually, best translated as `learning time`),offspring set their own "curriculum," choosing which skills they would like to acquire, rather than being told what they are going to have to learn. Motivation is thus at its highest level, and life skills are acquired quickly, easily, and joyfully.
 - In highly evolved societies there is neither "marriage" nor "business"—nor, for that matter, any of the artificial social constructions you have created to hold your society together.
 
-# Can Humans become HEBs?
+### Can Humans become HEBs?
  - Book says "observe, observe, and observe fully, then you will accelerate the process of beingness. 
  - Personally, I feel we humans are already HEBs. Yet, the soul of HEBs is sleeping in the right hemisphere of our brains. 
  - One way to become HEBs is to awaken the soul in the right brain and make balance between the left and the right brains. In this sense, I agree with `Erik Hoffmann`, who wrote the book `New Brain New World`. He says we can become new humans by developing `corpus callosum`, which is the bridge connecting the left and right brains.
