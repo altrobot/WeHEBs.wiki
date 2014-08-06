@@ -1,7 +1,7 @@
 * [Home](https://github.com/altrobot/WeHEBs/wiki/Home)
   * [Conversations with God](https://github.com/altrobot/WeHEBs/wiki/Conversations-with-God)
   * [New Brain New World](https://github.com/altrobot/WeHEBs/wiki/New-Brain-New-World)
-  * [My Stroke of Insight](https://github.com/altrobot/WeHEBs/wiki/My-Stroke-Insight)
+  * [My Stroke of Insight](https://github.com/altrobot/WeHEBs/wiki/Stroke-Insight)
   * [Why Brain](https://github.com/altrobot/WeHEBs/wiki/Why-Brain)
 * [Developing Brain](https://github.com/altrobot/WeHEBs/wiki/Developing-Brain)
   * [Brain Information](https://github.com/altrobot/WeHEBs/wiki/Brain-Information)
