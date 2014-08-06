@@ -1,5 +1,5 @@
 # Brain Sense
-* Explanation Video
+* Explanation Video (Click the image below)
 [![](http://img.youtube.com/vi/bkAWlR9tG_Q/0.jpg)](http://www.youtube.com/watch?v=bkAWlR9tG_Q)
 
 - You can install the [Brain Sense App](https://play.google.com/store/apps/details?id=net.wehebs.brainsense).
