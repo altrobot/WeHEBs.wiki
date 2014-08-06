@@ -48,6 +48,9 @@ Since the video ID is "bkAWlR9tG_Q", you can see the image with the following li
 ```
 http://img.youtube.com/vi/bkAWlR9tG_Q/0.jpg
 ```
-
+In Markdown you can simply insert the image and the link using the following code:
+```
+[![](http://img.youtube.com/vi/bkAWlR9tG_Q/0.jpg)](http://www.youtube.com/watch?v=bkAWlR9tG_Q)
+```
 # Good Luck To You
 If you liked my tutorial? then try my [Brain Sense](https://play.google.com/store/apps/details?id=net.wehebs.brainsense).
