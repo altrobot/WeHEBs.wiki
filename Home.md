@@ -43,5 +43,6 @@ I am strongly influenced by three books in the order of encountering:
 
  </table>
 
-# Why Brain?
+# Other References
+* [Key to the Ultimate Freedom](http://www.stillnessspeaks.com/sitehtml/llevenson/keystoultimate.pdf) by Lester Levenson 
 
