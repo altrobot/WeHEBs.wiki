@@ -44,5 +44,5 @@ I am strongly influenced by three books in the order of encountering:
  </table>
 
 # Other References
-* [Key to the Ultimate Freedom](http://www.stillnessspeaks.com/sitehtml/llevenson/keystoultimate.pdf) by Lester Levenson 
+* [Key to the Ultimate Freedom](http://www.stillnessspeaks.com/sitehtml/llevenson/keystoultimate.pdf) by Lester Levenson (Downloadable PDF) 
 
