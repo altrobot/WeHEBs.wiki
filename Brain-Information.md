@@ -12,5 +12,6 @@ The dendrites can actually grow or diminish depending on what the brain learns.
 * Reconstruction of Vision
 UC Berkeley reconstructed the vision that people see by analyzing the neural signals in the visual cortex.
 [![](http://img.youtube.com/vi/nsjDnYxJ0bo/0.jpg)](http://www.youtube.com/watch?v=nsjDnYxJ0bo)
+
 Recent research results [here](http://www.youtube.com/watch?v=zf8cOwew5Nw).
 
