@@ -6,6 +6,7 @@
 * [Developing Brain](https://github.com/altrobot/WeHEBs/wiki/Developing-Brain)
   * [Brain Information](https://github.com/altrobot/WeHEBs/wiki/Brain-Information)
   * [Massage Brain](https://github.com/altrobot/WeHEBs/wiki/Massage-Brain)
+* [Altruism](https://github.com/altrobot/WeHEBs/wiki/Altruism)
 * [Spiritual Anecdotes](https://github.com/altrobot/WeHEBs/wiki/Spiritual-Anecdote)
 
 ***
