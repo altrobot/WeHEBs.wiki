@@ -14,4 +14,6 @@ UC Berkeley reconstructed the vision that people see by analyzing the neural sig
 [![](http://img.youtube.com/vi/nsjDnYxJ0bo/0.jpg)](http://www.youtube.com/watch?v=nsjDnYxJ0bo)
 
 Recent research results [here](http://www.youtube.com/watch?v=zf8cOwew5Nw).
+* Activity a single neuron with light
+[![](http://img.youtube.com/vi/hupHAPF1fHY/0.jpg)](http://www.youtube.com/watch?v=hupHAPF1fHY)
 
