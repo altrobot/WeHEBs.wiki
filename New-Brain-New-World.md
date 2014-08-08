@@ -4,7 +4,7 @@ Visit [New Brain New World](http://www.newbrainnewworld.com) to read 40 years re
 He has been researching the relationships between brain and spiritual phenomena, especially using Electro-Encephalograpy (EEG).
 
 ### Hypotheses
-- The communication ability between the two brains is immature. 
+* The communication ability between the two brains is immature. 
 * If we make the right brain reincarnated and the two brain fully communicate each other, then we will become new humans.
 * Finally, we feel our souls.
 
