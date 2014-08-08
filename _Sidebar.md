@@ -7,6 +7,8 @@
   * [Brain Information](https://github.com/altrobot/WeHEBs/wiki/Brain-Information)
   * [Massage Brain](https://github.com/altrobot/WeHEBs/wiki/Massage-Brain)
 * [Spiritual Anecdotes](https://github.com/altrobot/WeHEBs/wiki/Spiritual-Anecdote)
+* [Brain Models]
+  * [HTM](https://github.com/altrobot/WeHEBs/wiki/HTM)
 * [Android Tutorials](https://github.com/altrobot/WeHEBs/wiki/Android)
   * [Releasing App](https://github.com/altrobot/WeHEBs/wiki/Releasing-App)
   * [Googole LeaderBoard](https://github.com/altrobot/WeHEBs/wiki/Google-Leaderboard)
