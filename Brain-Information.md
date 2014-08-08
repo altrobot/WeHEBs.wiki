@@ -5,6 +5,8 @@ A human brain has about 86 billions of neurons ([Source](http://www.theguardian.
 ### Right Brain
 
 ### Corpus Callosum
+[![](http://img.youtube.com/vi/YJLHDPTrUYk/0.jpg)](http://www.youtube.com/watch?v=YJLHDPTrUYk)
+The thick band of nerve tissue that connects the left and right hemispheres of the brain and carries information between them. Did you notice how important the corpus callosum is? It connects two brains! It is the passage between the left and the right hemispheres of the brain.
 
 ### Scientific Findings
 * Neural Plasticity
