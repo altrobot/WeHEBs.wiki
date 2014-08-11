@@ -22,9 +22,9 @@ The thick band of nerve tissue that connects the left and right hemispheres of t
 There are a few commercial devices to simply measure brain activities such as [Emotiv EPOC or Insight](http://emotiv.com), [NeuroSky](http://neurosky.com/), and [Mindflex](http://mindflexgames.com/). These devices are not for accurately measuring the brain activities but for interfacing between a brain and a computer.
 I have the EPOC and the Mindflex, but they are not good enough to really interface my brain to a computer.
 With these devices it is hard to measure the sole activity of a brain because muscle activities or eye movements disturb the measurement of the electricity caused by neural activities.
-* fMRI: functional Magnetic Resonance Imaging
+* fMRI (functional Magnetic Resonance Imaging): indirectly measures neural activity in the brain by detecting changes in blood flow due to increased activation of neurons in particular brain areas during specific tasks.
 * MEG (Magneto-Encephalography): measures the magnetic fields produced by electrical activity in the brain using superconducting quantum inference devices (SQUIDs).
-* NIRS (Near-infrared Spectroscopy): :+1: 
+* fNIRS (functional Near-infrared Spectroscopy): optically measures changes in blood oxygenation level caused by increased neural activity in the brain. It uses the characteristic of infrared light that penetrates the skull and enter a few centimeters into the cortex.
 
 ## Scientific Findings
 * Neural Plasticity
