@@ -13,7 +13,7 @@ We are all gods, and we are one.
 
 
 ## How to Measure Brain Activities?
-https://cloud.githubusercontent.com/assets/440303/3875758/28398d50-2155-11e4-9475-c9135b8e96fe.PNG
+![](https://cloud.githubusercontent.com/assets/440303/3875758/28398d50-2155-11e4-9475-c9135b8e96fe.PNG)
 
 ### Invasive Techniques
 * Intracellular Recording: measures voltage or current across the membrane of a single neuron. It performs only on slices of brain tissue "in vivo".
