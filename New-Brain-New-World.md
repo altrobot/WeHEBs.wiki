@@ -17,8 +17,7 @@ We are all gods, and we are one.
 (image source from the Guest Lecture of BCI By Miah, 2013)
 
 ### Invasive Techniques
-* Intracellular Recording: measures voltage or current across the membrane of a single neuron. It performs only on slices of brain tissue "in vivo".
-* Extracellular Recording: measures voltage or current   
+* Intracortical Recording: measures voltage or current across the membrane of a single neuron. 
 * ECoG: Electro-Corticography
 * EEG: Electro-Encephalography
 
