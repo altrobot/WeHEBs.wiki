@@ -23,8 +23,8 @@ There are a few commercial devices to simply measure brain activities such as [E
 I have the EPOC and the Mindflex, but they are not good enough to really interface my brain to a computer.
 With these devices it is hard to measure the sole activity of a brain because muscle activities or eye movements disturb the measurement of the electricity caused by neural activities.
 * fMRI: functional Magnetic Resonance Imaging
-* MEG: Magneto-Encephalography
-* NIRS: Near-infrared Spectroscopy 
+* MEG (Magneto-Encephalography): measures the magnetic fields produced by electrical activity in the brain using superconducting quantum inference devices (SQUIDs).
+* NIRS (Near-infrared Spectroscopy): :+1: 
 
 ## Scientific Findings
 * Neural Plasticity
