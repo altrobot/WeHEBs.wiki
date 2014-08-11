@@ -13,9 +13,10 @@ We are all gods, and we are one.
 
 
 ## How to Measure Brain Activities?
+
 ### Invasive Techniques
 * Intracellular Recording: measures voltage or current across the membrane of a single neuron. It performs only on slices of brain tissue "in vivo".
-* Extracellular Recording: measures voltage or current  
+* Extracellular Recording: measures voltage or current   
 * ECoG: Electro-Corticography
 * EEG: Electro-Encephalography
 
