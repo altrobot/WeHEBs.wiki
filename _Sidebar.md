@@ -5,7 +5,8 @@
   * [Why Brain](https://github.com/altrobot/WeHEBs/wiki/Why-Brain)
 * [Developing Brain](https://github.com/altrobot/WeHEBs/wiki/Developing-Brain)
   * [Brain Information](https://github.com/altrobot/WeHEBs/wiki/Brain-Information)
-  * [Massage Brain](https://github.com/altrobot/WeHEBs/wiki/Massage-Brain)
+  * [Brain Massage](https://github.com/altrobot/WeHEBs/wiki/Massage-Brain)
+  * [Brain Gym](https://github.com/altrobot/WeHEBs/wiki/Brain-Gym)
 * [Altruism](https://github.com/altrobot/WeHEBs/wiki/Altruism)
 * [Spiritual Anecdotes](https://github.com/altrobot/WeHEBs/wiki/Spiritual-Anecdote)
 
