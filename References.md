@@ -2,11 +2,22 @@
 <table>
     <tr>
     <td>
-          <a href=Conversations-with-God>
-          <img src="http://placehold.it/300x200"/></a>
+          <img src="http://placehold.it/100x60"/>
     </td>
     <td>
-         <p>The books</p>
+         <h3>Spark Your Brain</h3>
+         <p>The book description</p>
     </td>
     </tr>
+
+    <tr>
+    <td>
+          <img src="http://placehold.it/100x60"/>
+    </td>
+    <td>
+         <h3>Spark Your Brain</h3>
+         <p>The book description</p>
+    </td>
+    </tr>
+
 </table>
