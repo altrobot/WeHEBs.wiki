@@ -71,4 +71,14 @@
     </td>
     </tr>
 
+    <tr>
+    <td>
+          <img src="http://placehold.it/100x60"/>
+    </td>
+    <td>
+         <h3>[Key to the Ultimate Freedom](http://www.stillnessspeaks.com/sitehtml/llevenson/keystoultimate.pdf)</h3>
+         <p>The book description by Lester Levenson (Downloadable PDF) </p>
+    </td>
+    </tr>
+
 </table>
