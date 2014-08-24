@@ -1,5 +1,46 @@
 # References
 <table>
+
+    <tr>
+    <td>
+          <img src="http://placehold.it/100x60"/>
+    </td>
+    <td>
+         <h3>Ramtha The White Book</h3>
+         <p>The book description</p>
+    </td>
+    </tr>
+
+    <tr>
+    <td>
+          <img src="http://placehold.it/100x60"/>
+    </td>
+    <td>
+         <h3>Happier Than God</h3>
+         <p>The book description</p>
+    </td>
+    </tr>
+
+    <tr>
+    <td>
+          <img src="http://placehold.it/100x60"/>
+    </td>
+    <td>
+         <h3>Search Inside Yourself</h3>
+         <p>The book description</p>
+    </td>
+    </tr>
+
+    <tr>
+    <td>
+          <img src="http://placehold.it/100x60"/>
+    </td>
+    <td>
+         <h3>The Price of Altruism</h3>
+         <p>The book description</p>
+    </td>
+    </tr>
+
     <tr>
     <td>
           <img src="http://placehold.it/100x60"/>
