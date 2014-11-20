@@ -3,7 +3,7 @@
 
     <tr>
     <td>
-          <img src="http://noagendabookclub.com/wp-content/uploads/2012/12/sourcefieldinvestigations.jpg"/>
+          <img src="http://noagendabookclub.com/wp-content/uploads/2012/12/sourcefieldinvestigations.jpg"/ width="100px">
     </td>
     <td>
          <h3>Source Field Investigations</h3>
