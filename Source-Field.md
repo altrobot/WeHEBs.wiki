@@ -13,10 +13,10 @@
 
     <tr>
     <td>
-          <img src="http://placehold.it/100x60"/>
+          <img src="http://www.davidicke.com/wordpress/wp-content/uploads/legacy_images/stories/January20128/rem.jpg" width="100px"/>
     </td>
     <td>
-         <h3>REMEMBER WHO YOU ARE</h3>
+         <h3>Remember Who You Are</h3>
          <p>The book description</p>
     </td>
     </tr>
