@@ -11,6 +11,7 @@
 * [Altruism](https://github.com/altrobot/WeHEBs/wiki/Altruism)
 * [Spiritual Anecdotes](https://github.com/altrobot/WeHEBs/wiki/Spiritual-Anecdote)
 * [Source Field](https://github.com/altrobot/WeHEBs/wiki/Source-Field)
+* [Hypnosis](https://github.com/altrobot/WeHEBs/wiki/Hypnosis)
 
 ***
 * [Brain Models](https://github.com/altrobot/WeHEBs/wiki/Brain-Models)
