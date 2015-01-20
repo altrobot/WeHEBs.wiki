@@ -23,3 +23,4 @@
   * [Misc](https://github.com/altrobot/WeHEBs/wiki/Android-Misc)
 * [Politics](https://github.com/altrobot/WeHEBs/wiki/Politics)
   * [노무현](https://github.com/altrobot/WeHEBs/wiki/Roh-Moo-Hyun)
+* [Misc](https://github.com/altrobot/WeHEBs/wiki/Misc)
