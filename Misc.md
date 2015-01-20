@@ -1,15 +1,27 @@
-Temporal for listview
- - http://www.learn2crack.com/2013/10/android-custom-listview-images-text-example.html
-
-- full screen
-    <application
-        android:allowBackup="true"
-        android:icon="@drawable/ic_launcher"
-        android:label="@string/app_name"
-        android:theme="@android:style/Theme.NoTitleBar.Fullscreen" >
-
-- share button
-http://code.tutsplus.com/tutorials/android-sdk-implement-a-share-intent--mobile-8433
-
- - take a snapshot
-http://androidresearch.wordpress.com/2013/01/06/taking-a-screenshot-of-current-activity-in-android/
+# Steins;Gate 슈타인즈 게이트 한글 자막 순서 바로잡기 (++Steins%3BGate++BD+1920x1080+x264+FLAC+.torrent)
+2010년 방송된 슈타인즈 게이트. 타임머신에 대한 참신한 애니메이션이다.
+2015년 토렌트에서 받아서 보는 중 5편부터 한글 자막이 이상하다. 인터넷에 돌아다니는 자막을 모두 구해봤지만 자막 싱크가 안맞는 정도가 아니라 자막과 영상 에피소드가 엉망으로 섞여 있다. 자막이 문제가 아니라 영상 에피소드 번호가 잘못되어 있다.
+영상 순서를 다음과 같이 하면 문제가 해결된다.
+1-4화: 문제 없음
+기존 -> 변경필요
+5화 -> 7화
+6화 -> 5화
+7화 -> 6화
+8화 -> 10화
+9화 -> 8화
+10화 -> 9화
+11화 -> 13화
+12화 -> 11화
+13화 -> 12화
+14화 -> 16화
+15화 -> 14화
+16화 -> 15화
+17화 -> 19화
+18화 -> 17화
+19화 -> 18화
+20화 -> 22화
+21화 -> 20화
+22화 -> 21화
+23화 -> 25화
+24화 -> 23화
+25화 -> 24화
