@@ -17,6 +17,7 @@
 ***
 * [NonLAB](https://github.com/altrobot/WeHEBs/wiki/NonLAB)
   * [Imagination Power](https://github.com/altrobot/WeHEBs/wiki/Imagination)
+  * [Independent Living](https://github.com/altrobot/WeHEBs/wiki/Living)
 
 ***
 * [Brain Models](https://github.com/altrobot/WeHEBs/wiki/Brain-Models)
