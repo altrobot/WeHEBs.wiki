@@ -4,8 +4,6 @@
   * [My Stroke of Insight](https://github.com/altrobot/WeHEBs/wiki/Stroke-Insight)
   * [Why Brain](https://github.com/altrobot/WeHEBs/wiki/Why-Brain)
   * [References](https://github.com/altrobot/WeHEBs/wiki/References)
-* [NonLAB](https://github.com/altrobot/WeHEBs/wiki/NonLAB)
-  * [Imagination Power](https://github.com/altrobot/WeHEBs/wiki/Imagination)
 * [Developing Brain](https://github.com/altrobot/WeHEBs/wiki/Developing-Brain)
   * [Brain Information](https://github.com/altrobot/WeHEBs/wiki/Brain-Information)
   * [Brain Massage](https://github.com/altrobot/WeHEBs/wiki/Massage-Brain)
@@ -15,6 +13,10 @@
 * [Spiritual Anecdotes](https://github.com/altrobot/WeHEBs/wiki/Spiritual-Anecdote)
 * [Energy Field](https://github.com/altrobot/WeHEBs/wiki/Source-Field)
 * [Hypnosis](https://github.com/altrobot/WeHEBs/wiki/Hypnosis)
+
+***
+* [NonLAB](https://github.com/altrobot/WeHEBs/wiki/NonLAB)
+  * [Imagination Power](https://github.com/altrobot/WeHEBs/wiki/Imagination)
 
 ***
 * [Brain Models](https://github.com/altrobot/WeHEBs/wiki/Brain-Models)
