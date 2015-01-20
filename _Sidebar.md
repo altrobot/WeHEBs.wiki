@@ -17,6 +17,7 @@
 ***
 * [NonLAB](https://github.com/altrobot/WeHEBs/wiki/NonLAB)
   * [Imagination Power](https://github.com/altrobot/WeHEBs/wiki/Imagination)
+  * [Paruresis Cure](https://github.com/altrobot/WeHEBs/wiki/Paruresis-Cure)
   * [Independent Living](https://github.com/altrobot/WeHEBs/wiki/Living)
 
 ***
