@@ -4,6 +4,7 @@ I am the first and only member for the moment, Non-Norm (난놈) 0x1.
 ![](http://i.imgur.com/XIP2J.jpg)
 
 ### Projects
+ - Spreading Feeling of Love Everywhere
  - Strengthening Imagination Power
  - Building Spiritual Society
  - Economically Independent Living
