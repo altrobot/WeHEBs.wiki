@@ -26,4 +26,5 @@
 - 24화 -> 23화
 - 25화 -> 24화
 - 설명 동영상
+
 [![](http://img.youtube.com/vi/nlvehw3MN3o/0.jpg)](http://www.youtube.com/watch?v=nlvehw3MN3o)
