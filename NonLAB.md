@@ -4,6 +4,9 @@ I am the first and only member for the moment, Non-Norm (난놈) 0x1.
 ![](http://i.imgur.com/XIP2J.jpg)
 
 ### Projects
- - Imagination Power
+ - Strengthening Imagination Power
+ - Building Spiritual Society
  - Economically Independent Living
+ - Contacting Aliens (CE5)
+ 
 
