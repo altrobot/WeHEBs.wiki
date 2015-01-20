@@ -1,0 +1,1 @@
+Imagination has strong power to change our realities, I believe!
