@@ -1,6 +1,6 @@
 ### 앱
- * 모바일웹 버전 
- * 안드로이드앱 버전
+ * [모바일웹 버전](https://altrobot.github.io/love_spreading) 
+ * [안드로이드앱 버전](https://play.google.com/store/apps/details?id=net.wehebs.lovespreading)
 
 ### 개발 취지
 사람들은 사랑에 목말라 하지만 표현이 서투르거나 표현하지 않는 경향이 있습니다. 작은 사랑 메시지를 주고 받아도 주는 사람, 받는 사람 모두 사랑의 감정을 느낄 수 있습니다. 사랑의 감정이 온 지구로 우주로 퍼져나는 모습을 떠올립니다.
