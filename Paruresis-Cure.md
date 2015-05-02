@@ -16,8 +16,8 @@ Visualization is a powerful tool to control your body.
 
 ### Method 2: Conditioning
 You might feel comfortable in case that some conditions which you make for peeing are met.
-Step 1. Go to restroom
-Step 2. Set conditions that make your feel comfortable such as if someone washes his/her hands.
+- Step 1. Go to restroom
+- Step 2. Set conditions that make your feel comfortable such as if someone washes his/her hands.
         The condition that I use is "If I found a snake on the wall, I could pee". I can visualize a snake on the wall using the patterns on the wall. You can visualize what you imagine.
-Step 3. Now you feel comfortable since your pre-conditions are met. You can pee.
+- Step 3. Now you feel comfortable since your pre-conditions are met. You can pee.
 
