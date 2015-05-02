@@ -11,7 +11,7 @@
   * [Brain Gym](https://github.com/altrobot/WeHEBs/wiki/Brain-Gym)
 * [Altruism](https://github.com/altrobot/WeHEBs/wiki/Altruism)
 * [Spiritual Anecdotes](https://github.com/altrobot/WeHEBs/wiki/Spiritual-Anecdote)
-* [Energy Field](https://github.com/altrobot/WeHEBs/wiki/Source-Field)
+* [Energy Field](https://github.com/altrobot/WeHEBs/wiki/Energy-Field)
 * [Hypnosis](https://github.com/altrobot/WeHEBs/wiki/Hypnosis)
 
 ***
