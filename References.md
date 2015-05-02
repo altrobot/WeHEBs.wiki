@@ -6,6 +6,16 @@
           <img src="http://placehold.it/100x60"/>
     </td>
     <td>
+         <h3>9가지 의식 혁명</h3>
+         <p>닐 도날드 월시의 신작</p>
+    </td>
+    </tr>
+
+    <tr>
+    <td>
+          <img src="http://placehold.it/100x60"/>
+    </td>
+    <td>
          <h3>Ramtha The White Book</h3>
          <p>The book description</p>
     </td>
