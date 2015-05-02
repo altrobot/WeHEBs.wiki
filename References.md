@@ -3,7 +3,7 @@
 
     <tr>
     <td>
-          <img src="http://placehold.it/100x60"/>
+          <img src="http://image.yes24.com/momo/TopCate427/MidCate008/42675101.jpg" width="100" height="60"/>
     </td>
     <td>
          <h3>9가지 의식 혁명</h3>
