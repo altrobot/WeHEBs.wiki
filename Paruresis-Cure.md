@@ -9,7 +9,7 @@ Worrying is the most dangerous thing when you are peeing.
 
 ### Method 1: Visualization
 Visualization is a powerful tool to control your body.
-- Step 1. watch videos related to peeing something like [this](https://www.youtube.com/watch?v=OCE8HezwqP4)
+- Step 1. watch videos related to peeing something like [this](https://www.youtube.com/watch?v=OCE8HezwqP4) or [this](https://www.youtube.com/watch?v=31jQYg7hnLk)
 - Step 2. Go to restroom
 - Step 3. Visualize what you have seen. You may close your eyes to strengthen the effect of the visualization.
 - Step 4. Now you can pee.
