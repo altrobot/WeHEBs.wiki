@@ -28,3 +28,5 @@ elders.
  - One way to become HEBs is to awaken the soul in the right brain and make balance between the left and the right brains. In this sense, I agree with `Erik Hoffmann`, who wrote the book `New Brain New World`. He says we can become new humans by developing `corpus callosum`, which is the bridge connecting the left and right brains.
  - The methods to develop the `corpus callosum` are not clear yet. But I think it can be developed by doing something that uses both brains or frequently communicates both brains. 
  - Our first attempt will be make an app that enables balancing the left and the right brains. The contents related to this topic are described in the [Massage Brain](https://github.com/altrobot/WeHEBs/wiki/Massage-Brain) section.
+### 한국 신과 나눈 이야기 모임
+ - [신나이](http://cafe.naver.com/cwgkorea)
