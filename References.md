@@ -41,24 +41,13 @@
 
     <tr>
     <td>
-          <img src="http://placehold.it/100x60"/>
+          <img src="http://image.yes24.com/goods/8907134/L" width="80"/>
     </td>
     <td>
          <h3>Search Inside Yourself</h3>
          <p>The book description</p>
     </td>
     </tr>
-
-    <tr>
-    <td>
-          <img src="http://placehold.it/100x60"/>
-    </td>
-    <td>
-         <h3>The Price of Altruism</h3>
-         <p>The book description</p>
-    </td>
-    </tr>
-
     <tr>
     <td>
           <img src="http://placehold.it/100x60"/>
@@ -68,7 +57,6 @@
          <p>The book description</p>
     </td>
     </tr>
-
     <tr>
     <td>
           <img src="http://placehold.it/100x60"/>
