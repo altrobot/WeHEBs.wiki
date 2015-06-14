@@ -53,35 +53,6 @@
           <img src="http://placehold.it/100x60"/>
     </td>
     <td>
-         <h3>Spark Your Brain</h3>
-         <p>The book description</p>
-    </td>
-    </tr>
-    <tr>
-    <td>
-          <img src="http://placehold.it/100x60"/>
-    </td>
-    <td>
-         <h3>The Power of Habit</h3>
-         <p>The book description</p>
-    </td>
-    </tr>
-
-    <tr>
-    <td>
-          <img src="http://placehold.it/100x60"/>
-    </td>
-    <td>
-         <h3>Drawing On The Artist Within</h3>
-         <p>The book description</p>
-    </td>
-    </tr>
-
-    <tr>
-    <td>
-          <img src="http://placehold.it/100x60"/>
-    </td>
-    <td>
          <h3><a href="http://www.stillnessspeaks.com/sitehtml/llevenson/keystoultimate.pdf">Key to the Ultimate Freedom</a></h3>
          <p>The book description by Lester Levenson (Downloadable PDF) </p>
     </td>
