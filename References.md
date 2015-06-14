@@ -21,7 +21,7 @@
     </tr>
     <tr>
     <td>
-          <img src=http://ecx.images-amazon.com/images/I/31VPK8NJVXL.jpg" width="80"/>
+          <img src="http://ecx.images-amazon.com/images/I/31VPK8NJVXL.jpg" width="80"/>
     </td>
     <td>
          <h3>Ramtha The White Book</h3>
