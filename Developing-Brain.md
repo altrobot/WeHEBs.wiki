@@ -1,5 +1,6 @@
 ### Massage Your Brain
 Personally I have been developing smartphone apps to help you massage your brain.
+For more detail, please visit the [Brain Massage](https://github.com/altrobot/WeHEBs/wiki/Massage-Brain)
 
 ### References
 <table>
