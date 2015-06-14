@@ -10,7 +10,15 @@
          <p>닐 도날드 월시의 신작</p>
     </td>
     </tr>
-
+    <tr>
+    <td>
+          <img src="http://image.yes24.com/goods/4059659/L" width="80" height="100"/>
+    </td>
+    <td>
+         <h3>우주가 사라지다</h3>
+         <p>닐 도날드 월시의 신작</p>
+    </td>
+    </tr>
     <tr>
     <td>
           <img src="http://placehold.it/100x60"/>
