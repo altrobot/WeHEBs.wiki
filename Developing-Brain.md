@@ -32,19 +32,37 @@ Personally I am developing an smartphone app to help you massage your brain.
     </tr>
     <tr>
     <td>
-          <img src="http://image.yes24.com/goods/7517051/L" width="100px"/>
+          <img src="http://image.yes24.com/goods/3497044/L" width="100px"/>
     </td>
     <td>
-         <h3>이타적 인간의 뇌</h3>
+         <h3>뇌를 움직이는 메모</h3>
          <p>The book description</p>
     </td>
     </tr>
     <tr>
     <td>
-          <img src="http://image.yes24.com/goods/17204619/L" width="100px"/>
+          <img src="http://image.yes24.com/goods/3008905/L" width="100px"/>
     </td>
     <td>
-         <h3>인공지능, 붓다를 꿈꾸다</h3>
+         <h3>앞쪽형 인간</h3>
+         <p>The book description</p>
+    </td>
+    </tr>
+    <tr>
+    <td>
+          <img src="http://image.yes24.com/goods/8919358/L" width="100px"/>
+    </td>
+    <td>
+         <h3>내면의 그림, 우뇌로 그리기</h3>
+         <p>The book description</p>
+    </td>
+    </tr>
+    <tr>
+    <td>
+          <img src="http://image.yes24.com/goods/8526938/L" width="100px"/>
+    </td>
+    <td>
+         <h3>뉴로피드백, 두뇌의 자기치유</h3>
          <p>The book description</p>
     </td>
     </tr>
