@@ -66,4 +66,22 @@ Personally I am developing an smartphone app to help you massage your brain.
          <p>The book description</p>
     </td>
     </tr>
+    <tr>
+    <td>
+          <img src="http://image.yes24.com/goods/3100386/L" width="100px"/>
+    </td>
+    <td>
+         <h3>뇌 생각의 출현</h3>
+         <p>The book description</p>
+    </td>
+    </tr>
+    <tr>
+    <td>
+          <img src="http://image.yes24.com/goods/7822535/L" width="100px"/>
+    </td>
+    <td>
+         <h3>믿는다는 것의 과학</h3>
+         <p>The book description</p>
+    </td>
+    </tr>
 </table>
