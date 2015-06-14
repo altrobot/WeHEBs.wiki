@@ -32,10 +32,11 @@ Personally I am developing an smartphone app to help you massage your brain.
     </tr>
     <tr>
     <td>
+          <a href="Brain-Memo">
           <img src="http://image.yes24.com/goods/3497044/L" width="100px"/>
     </td>
     <td>
-         <h3>뇌를 움직이는 메모</h3>
+         <h3><a href="Brain-Memo">뇌를 움직이는 메모</a></h3>
          <p>메모 기술</p>
     </td>
     </tr>
