@@ -102,4 +102,13 @@ Personally I am developing an smartphone app to help you massage your brain.
          <p>습관은 바뀌어진다.</p>
     </td>
     </tr>
+    <tr>
+    <td>
+          <img src="http://image.yes24.com/goods/10992426/L" width="100px"/>
+    </td>
+    <td>
+         <h3>초일류들의 뇌 사용법 이매진</h3>
+         <p>천재들의 뇌 사용법? 마약?</p>
+    </td>
+    </tr>
 </table>
