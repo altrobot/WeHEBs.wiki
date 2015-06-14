@@ -1,4 +1,5 @@
 ## Review
+### Intro
 - By writing a memo, the right and the left hemispheres of the brain are activated, and then the brain itself enhances. 
 - Emotion-related memo by the right hemisphere of the brain.
 - Number-related memo by the left hemisphere of the brain.
@@ -17,6 +18,7 @@
 - Making an action following the schedule
 - Reviewing the whole process 
 
+### Conclusions
 - Brain is sincere and has an energy-efficient mechanism. Boredness makes the brain go into the energy-safe mode.
 - Keep asking “why”
 - Writing a memo about what you realize
