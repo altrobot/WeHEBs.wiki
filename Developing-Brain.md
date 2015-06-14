@@ -1,7 +1,7 @@
-## Massage Your Brain
+### Massage Your Brain
 Personally I am developing an smartphone app to help you massage your brain.
 
-## References
+### References
 <table>
     <tr>
     <td>
