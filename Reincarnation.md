@@ -3,20 +3,20 @@
 
     <tr>
     <td>
-          <img src="http://noagendabookclub.com/wp-content/uploads/2012/12/sourcefieldinvestigations.jpg"/ width="100px">
+          <img src="http://image.yes24.com/goods/17296526/L"/ width="100px">
     </td>
     <td>
-         <h3>Source Field Investigations</h3>
+         <h3>당신, 전생에서 읽어드립니다</h3>
          <p>The book description</p>
     </td>
     </tr>
 
     <tr>
     <td>
-          <img src="http://www.davidicke.com/wordpress/wp-content/uploads/legacy_images/stories/January20128/rem.jpg" width="100px"/>
+          <img src="http://image.yes24.com/goods/2592781/L" width="100px"/>
     </td>
     <td>
-         <h3>Remember Who You Are</h3>
+         <h3>신비한 최면이야기</h3>
          <p>The book description</p>
     </td>
     </tr>
