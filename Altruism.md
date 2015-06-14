@@ -46,6 +46,15 @@ The notion of altruism assumes that people can do things for others with no moti
     </tr>
     <tr>
     <td>
+          <img src="http://ecx.images-amazon.com/images/I/518LvETyrJL._SY344_BO1,204,203,200_.jpg" width="80"/>
+    </td>
+    <td>
+         <h3>The Price of Altruism</h3>
+         <p>The book description</p>
+    </td>
+    </tr>
+    <tr>
+    <td>
           <img src="http://image.yes24.com/goods/17204619/L" width="100px"/>
     </td>
     <td>
