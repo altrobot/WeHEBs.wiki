@@ -1,5 +1,5 @@
 ### Massage Your Brain
-Personally I am developing an smartphone app to help you massage your brain.
+Personally I have been developing smartphone apps to help you massage your brain.
 
 ### References
 <table>
