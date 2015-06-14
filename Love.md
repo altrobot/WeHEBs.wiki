@@ -6,3 +6,17 @@
 
 ### 신성한 이끌림
 내가 하는 모든 것은 내가 겪는 모든 것은 신성한 이끌림으로 인한 것이다.
+
+### References
+<table>
+
+    <tr>
+    <td>
+          <img src="http://image.yes24.com/goods/1388899/L" width="80" height="100"/>
+    </td>
+    <td>
+         <h3>사랑을 실천하는 영혼을 위한 닭고기수프</h3>
+         <p>자원봉사</p>
+    </td>
+    </tr>
+</table>
