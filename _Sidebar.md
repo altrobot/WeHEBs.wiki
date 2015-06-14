@@ -12,6 +12,7 @@
   * [Face/Head Massage](https://github.com/altrobot/WeHEBs/wiki/Massage-Face)
   * [Brain Gym](https://github.com/altrobot/WeHEBs/wiki/Brain-Gym)
 * [Altruism](https://github.com/altrobot/WeHEBs/wiki/Altruism)
+  * [News](https://github.com/altrobot/WeHEBs/wiki/Altruism-News)
 * [Spiritual Anecdotes](https://github.com/altrobot/WeHEBs/wiki/Spiritual-Anecdote)
 * [Energy Field](https://github.com/altrobot/WeHEBs/wiki/Energy-Field)
 * [Reincarnation](https://github.com/altrobot/WeHEBs/wiki/Reincarnation)
