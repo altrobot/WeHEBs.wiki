@@ -7,7 +7,7 @@
     </td>
     <td>
          <h3>소스필드</h3>
-         <p>The book description</p>
+         <p>기이 현상을 과학으로 풀다.</p>
     </td>
     </tr>
     <tr>
@@ -16,7 +16,7 @@
     </td>
     <td>
          <h3>데이비드 아이크의 X파일</h3>
-         <p>The book description</p>
+         <p>가장 강력하게 세계 정부를 비판하다.</p>
     </td>
     </tr>
     <tr>
@@ -25,7 +25,16 @@
     </td>
     <td>
          <h3>은폐된 진실, 금지된 지식</h3>
-         <p>The book description</p>
+         <p>외계인 호출 방법 CE5</p>
+    </td>
+    </tr>
+    <tr>
+    <td>
+          <img src="http://image.yes24.com/goods/11268008/L" width="100px"/>
+    </td>
+    <td>
+         <h3>외계인 인터뷰</h3>
+         <p>로즈웰에 추락한 외계인 전해주는 지구의 비밀</p>
     </td>
     </tr>
 </table>
