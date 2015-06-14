@@ -21,3 +21,5 @@ You might feel comfortable in case that some conditions which you make for peein
         The condition that I use is "If I found a snake on the wall, I could pee". I can visualize a snake on the wall using the patterns on the wall. You can visualize what you imagine.
 - Step 3. Now you feel comfortable since your pre-conditions are met. You can pee.
 
+### Method 3: Coming-out
+You can let your colleagues or friends know your problem. Believe that you can pee!
