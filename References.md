@@ -7,7 +7,7 @@
     </td>
     <td>
          <h3>9가지 의식 혁명</h3>
-         <p>닐 도날드 월시의 신작</p>
+         <p>마음과 영혼이 동작하는 방식을 전한다.</p>
     </td>
     </tr>
     <tr>
@@ -16,7 +16,7 @@
     </td>
     <td>
          <h3>우주가 사라지다</h3>
-         <p>닐 도날드 월시의 신작</p>
+         <p>기적수업을 통해 배우는 예수의 진정한 가르침</p>
     </td>
     </tr>
     <tr>
@@ -25,7 +25,7 @@
     </td>
     <td>
          <h3>Ramtha The White Book</h3>
-         <p>The book description</p>
+         <p>람싸의 가르침</p>
     </td>
     </tr>
 
@@ -35,7 +35,7 @@
     </td>
     <td>
          <h3>Happier Than God</h3>
-         <p>The book description</p>
+         <p>행복은 내 안에 있다.</p>
     </td>
     </tr>
 
@@ -45,7 +45,7 @@
     </td>
     <td>
          <h3>Search Inside Yourself</h3>
-         <p>The book description</p>
+         <p>평온함을 찾아서</p>
     </td>
     </tr>
 
@@ -55,7 +55,7 @@
     </td>
     <td>
          <h3>성공의 문을 여는 마스터키</h3>
-         <p>The book description</p>
+         <p>삶의 비밀을 밝히다</p>
     </td>
     </tr>
     <tr>
@@ -64,7 +64,7 @@
     </td>
     <td>
          <h3>철학의 발견</h3>
-         <p>The book description</p>
+         <p>일반인을 위한 삶을 다시 보기</p>
     </td>
     </tr>
     <tr>
