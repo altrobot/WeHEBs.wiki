@@ -48,6 +48,16 @@
          <p>The book description</p>
     </td>
     </tr>
+
+    <tr>
+    <td>
+          <img src="http://image.yes24.com/goods/3396467/L" width="80"/>
+    </td>
+    <td>
+         <h3>성공의 문을 여는 마스터키</h3>
+         <p>The book description</p>
+    </td>
+    </tr>
     <tr>
     <td>
           <img src="http://placehold.it/100x60"/>
