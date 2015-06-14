@@ -7,15 +7,14 @@ The notion of altruism assumes that people can do things for others with no moti
 
 
 ### References
-* The Human Brain Book by Rita Carter
 <table>
     <tr>
     <td>
-          <img src="http://image.yes24.com/goods/11457523/L"/ width="100px">
+          <img src="http://image.yes24.com/goods/12530742/L" width="100px">
     </td>
     <td>
          <h3>소스필드</h3>
-         <p>The book description</p>
+         <p>Human Brain Book</p>
     </td>
     </tr>
     <tr>
