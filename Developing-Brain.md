@@ -9,7 +9,7 @@ Personally I am developing an smartphone app to help you massage your brain.
     </td>
     <td>
          <h3>운동화 신은 뇌</h3>
-         <p>Human Brain Book</p>
+         <p>운동과 뇌의 관계를 밝히다</p>
     </td>
     </tr>
     <tr>
@@ -18,7 +18,7 @@ Personally I am developing an smartphone app to help you massage your brain.
     </td>
     <td>
          <h3>뇌호흡</h3>
-         <p>The book description</p>
+         <p>뇌간을 깨워 뇌의 주인이 되라</p>
     </td>
     </tr>
     <tr>
@@ -27,7 +27,7 @@ Personally I am developing an smartphone app to help you massage your brain.
     </td>
     <td>
          <h3>5분 뇌운동</h3>
-         <p>The book description</p>
+         <p>몸을 움직여 뇌를 운동시키자</p>
     </td>
     </tr>
     <tr>
@@ -36,7 +36,7 @@ Personally I am developing an smartphone app to help you massage your brain.
     </td>
     <td>
          <h3>뇌를 움직이는 메모</h3>
-         <p>The book description</p>
+         <p>메모 기술</p>
     </td>
     </tr>
     <tr>
@@ -45,7 +45,7 @@ Personally I am developing an smartphone app to help you massage your brain.
     </td>
     <td>
          <h3>앞쪽형 인간</h3>
-         <p>The book description</p>
+         <p>전뇌형 인간 되는 방법</p>
     </td>
     </tr>
     <tr>
@@ -54,7 +54,7 @@ Personally I am developing an smartphone app to help you massage your brain.
     </td>
     <td>
          <h3>내면의 그림, 우뇌로 그리기</h3>
-         <p>The book description</p>
+         <p>우뇌가 생각하는 방식으로 그림 그리기</p>
     </td>
     </tr>
     <tr>
@@ -63,7 +63,7 @@ Personally I am developing an smartphone app to help you massage your brain.
     </td>
     <td>
          <h3>뉴로피드백, 두뇌의 자기치유</h3>
-         <p>The book description</p>
+         <p>뉴로피드백을 통한 심리치료 사례</p>
     </td>
     </tr>
     <tr>
@@ -72,7 +72,7 @@ Personally I am developing an smartphone app to help you massage your brain.
     </td>
     <td>
          <h3>뇌 생각의 출현</h3>
-         <p>The book description</p>
+         <p>세포, 뇌, 우주까지 정보 총망라</p>
     </td>
     </tr>
     <tr>
@@ -81,7 +81,7 @@ Personally I am developing an smartphone app to help you massage your brain.
     </td>
     <td>
          <h3>믿는다는 것의 과학</h3>
-         <p>The book description</p>
+         <p>믿는다는 것의 의미를 찾아서</p>
     </td>
     </tr>
     <tr>
@@ -90,7 +90,7 @@ Personally I am developing an smartphone app to help you massage your brain.
     </td>
     <td>
          <h3>주인과 심부름꾼</h3>
-         <p>The book description</p>
+         <p>주인은 우뇌, 좌뇌는 심부름꾼</p>
     </td>
     </tr>
     <tr>
@@ -99,7 +99,7 @@ Personally I am developing an smartphone app to help you massage your brain.
     </td>
     <td>
          <h3>습관의 힘</h3>
-         <p>The book description</p>
+         <p>습관은 바뀌어진다.</p>
     </td>
     </tr>
 </table>
