@@ -3,20 +3,29 @@
 
     <tr>
     <td>
-          <img src="http://noagendabookclub.com/wp-content/uploads/2012/12/sourcefieldinvestigations.jpg"/ width="100px">
+          <img src="http://image.yes24.com/goods/11457523/L"/ width="100px">
     </td>
     <td>
-         <h3>Source Field Investigations</h3>
+         <h3>소스필드</h3>
          <p>The book description</p>
     </td>
     </tr>
 
     <tr>
     <td>
-          <img src="http://www.davidicke.com/wordpress/wp-content/uploads/legacy_images/stories/January20128/rem.jpg" width="100px"/>
+          <img src="http://image.yes24.com/goods/14686773/L" width="100px"/>
     </td>
     <td>
-         <h3>Remember Who You Are</h3>
+         <h3>데이비드 아이크의 X파일</h3>
+         <p>The book description</p>
+    </td>
+    </tr>
+    <tr>
+    <td>
+          <img src="http://image.yes24.com/goods/17204619/L" width="100px"/>
+    </td>
+    <td>
+         <h3>인공지능, 붓다를 꿈꾸다</h3>
          <p>The book description</p>
     </td>
     </tr>
