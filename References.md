@@ -60,6 +60,15 @@
     </tr>
     <tr>
     <td>
+          <img src="http://image.yes24.com/goods/8930515/L" width="80"/>
+    </td>
+    <td>
+         <h3>철학의 발견</h3>
+         <p>The book description</p>
+    </td>
+    </tr>
+    <tr>
+    <td>
           <img src="http://placehold.it/100x60"/>
     </td>
     <td>
