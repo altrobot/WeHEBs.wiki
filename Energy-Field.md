@@ -20,13 +20,4 @@
          <p>The book description</p>
     </td>
     </tr>
-    <tr>
-    <td>
-          <img src="http://image.yes24.com/goods/17204619/L" width="100px"/>
-    </td>
-    <td>
-         <h3>인공지능, 붓다를 꿈꾸다</h3>
-         <p>The book description</p>
-    </td>
-    </tr>
 </table>
