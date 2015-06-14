@@ -31,7 +31,7 @@
 
     <tr>
     <td>
-          <img src="http://placehold.it/100x60"/>
+          <img src="http://ecx.images-amazon.com/images/I/416cXrC5GAL._SY344_BO1,204,203,200_.jpg" width="80"/>
     </td>
     <td>
          <h3>Happier Than God</h3>
