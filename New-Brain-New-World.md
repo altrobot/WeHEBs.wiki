@@ -36,13 +36,13 @@ We are all gods, and we are one.
 - 인간 뇌: 신피질 (Neo-cortex). 인지 기능 담당.
 - 삼위일체 뇌. 생존 -> 느낌 -> 사고
 - **세 개의 뇌는 세 개의 의식을 갖고 있으며, 수억 년 동안 진화해 왔다.**
-![](http://wehebs.net/images/brain_types.jpg)
+![](http://wehebs.net/images/brain_types.JPG)
 
 ### 좌우 두 개의 뇌, 두 개의 마음
 - 분할뇌: 좌뇌와 우뇌의 단절. 좌반구와 우반구를 연결하는 뇌량을 절단시켜보니 두 개의 마음이 독립적인 것처럼 보임. (Roger Sperry 연구) 
 - 대뇌의 좌반구와 우반구는 뇌량으로 연결됨. 2억개 이상의 신경다발. 두 반구에서 처리하는 신체 활동, 감각 지각, 사고를 조정하고 통합하는 중요한 역할.
 - **뇌량이 절단되면 좌반구와 우반구는 조화할 수 없다.**
-![](http://wehebs.net/images/corpus_callosum.jpg)
+![](http://wehebs.net/images/corpus_callosum.JPG)
 
 ### 뇌량 (Corpus Callosum)
 - 좌우반구를 연결하는데 5억개나 되는 많은 신경섬유가 필요한 이유가 반드시 존재할 것이다.
