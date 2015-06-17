@@ -55,6 +55,7 @@ The notion of altruism assumes that people can do things for others with no moti
     </tr>
     <tr>
     <td>
+          <a href="인공지능-붓다">
           <img src="http://image.yes24.com/goods/17204619/L" width="100px"/>
     </td>
     <td>
