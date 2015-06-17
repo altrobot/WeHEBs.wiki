@@ -33,7 +33,7 @@ For more detail, please visit the [Brain Massage](https://github.com/altrobot/We
     </tr>
     <tr>
     <td>
-          <a href="Brain-Memo">
+          <a href="https://www.youtube.com/watch?v=bslORZm9Ndk">
           <img src="http://image.yes24.com/goods/3497044/L" width="100px"/>
     </td>
     <td>
