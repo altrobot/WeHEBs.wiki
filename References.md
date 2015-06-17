@@ -3,11 +3,11 @@
 
     <tr>
     <td>
-          <a href="9가지의식혁명">
+          <a href="9가지-의식혁명">
           <img src="http://image.yes24.com/momo/TopCate427/MidCate008/42675101.jpg" width="80" height="100"/>
     </td>
     <td>
-         <h3><a href="9가지의식혁명">9가지 의식 혁명</a></h3>
+         <h3><a href="9가지-의식혁명">9가지 의식 혁명</a></h3>
          <p>마음과 영혼이 동작하는 방식을 전한다.</p>
     </td>
     </tr>
