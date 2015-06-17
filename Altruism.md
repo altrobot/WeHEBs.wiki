@@ -13,7 +13,7 @@ The notion of altruism assumes that people can do things for others with no moti
           <img src="http://image.yes24.com/goods/12530742/L" width="100px">
     </td>
     <td>
-         <h3>Human Brain Boo</h3>
+         <h3>Human Brain Book</h3>
          <p>Human Brain Book</p>
     </td>
     </tr>
@@ -42,7 +42,7 @@ The notion of altruism assumes that people can do things for others with no moti
     </td>
     <td>
          <h3><a href="New-Brain-New-World">이타적 인간의 뇌</a></h3>
-         <p>The book description</p>
+         <p>새로운 세상을 맞이하는 뇌</p>
     </td>
     </tr>
     <tr>
