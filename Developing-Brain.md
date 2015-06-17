@@ -18,7 +18,7 @@ For more detail, please visit the [Brain Massage](https://github.com/altrobot/We
           <img src="http://image.yes24.com/goods/5735883/L" width="100px"/>
     </td>
     <td>
-         <h3>뇌호흡</h3>
+         <h3><a href="뇌호흡">뇌호흡</a></h3>
          <p>뇌간을 깨워 뇌의 주인이 되라</p>
     </td>
     </tr>
