@@ -1,5 +1,5 @@
 ### Lyrics
-
+```
 Love is the solution
 Love your neighbors; love your friends
 Love yourself if you can bear it
@@ -44,3 +44,4 @@ Love is the solution
 Love is the solution
 Love is the solution
 Love is the solution
+```
