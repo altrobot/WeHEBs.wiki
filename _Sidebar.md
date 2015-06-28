@@ -1,4 +1,4 @@
-* [WeHEBs](https://github.com/altrobot/WeHEBs/wiki/Home)
+* [HEBs](https://github.com/altrobot/WeHEBs/wiki/Home)
   * [Conversations with God](https://github.com/altrobot/WeHEBs/wiki/Conversations-with-God)
   * [New Brain New World](https://github.com/altrobot/WeHEBs/wiki/New-Brain-New-World)
   * [My Stroke of Insight](https://github.com/altrobot/WeHEBs/wiki/Stroke-Insight)
