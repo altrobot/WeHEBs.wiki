@@ -13,6 +13,7 @@
 
     <tr>
     <td>
+          <a href="http://movie.daum.net/moviedetail/moviedetailMain.do?movieId=1601">
           <img src="http://t1.daumcdn.net/thumb/C198x288/?fname=http%3A%2F%2Fcfile189.uf.daum.net%2Fimage%2F146F1B10ACC3E1F1BED21C" width="80" height="100"/>
     </td>
     <td>
@@ -23,6 +24,7 @@
 
     <tr>
     <td>
+          <a href="http://movie.daum.net/moviedetail/moviedetailMain.do?movieId=18709">
           <img src="http://t1.daumcdn.net/thumb/C198x288/?fname=http%3A%2F%2Fcfile89.uf.daum.net%2Fimage%2F14497710B06010046FAECE" width="80" height="100"/>
     </td>
     <td>
