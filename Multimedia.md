@@ -43,7 +43,7 @@
           <img src="https://images-na.ssl-images-amazon.com/images/I/510rzvuPLjL._SS280.jpg" width="80" height="100"/>
     </td>
     <td>
-         <h3>Love is the Solution</h3>
+         <h3><a href="Love-is-the-Solution">Love is the Solution</h3>
          <p>Will Kimbrough의 노래. 제목대로 모든 것은 사랑으로!</p>
     </td>
     </tr>
