@@ -2,6 +2,7 @@
 <table>
     <tr>
     <td>
+          <a href="http://movie.daum.net/moviedetail/moviedetailMain.do?movieId=42605">
           <img src="http://t1.daumcdn.net/thumb/R678x0/?fname=http%3A%2F%2Fcfile89.uf.daum.net%2Fimage%2F146F1B10ACC3E946C52C41" width="80" height="100"/>
     </td>
     <td>
