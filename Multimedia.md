@@ -64,7 +64,7 @@
     </td>
     <td>
          <h3><a href="https://www.youtube.com/watch?v=2XwmhRkAkvg">David Wilcock</a></h3>
-         <p>The Synchronicity Key. 비주류 과학</p>
+         <p>비주류 과학. The Synchronicity Key.</p>
     </td>
     </tr>
 </table>
