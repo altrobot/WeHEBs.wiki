@@ -45,3 +45,5 @@ Love is the solution
 Love is the solution
 Love is the solution
 ```
+You can hear the song here[https://archive.org/details/TheSonsOfTheLawOfOnePodcast_550],
+Click the "89 Episode Eighteen - The Starseed Transmissions" episode and slide around 48:30. 
