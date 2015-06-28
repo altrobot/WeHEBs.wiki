@@ -50,7 +50,7 @@
 <table>
     <tr>
     <td>
-          <img src="http://img.youtube.com/vi/_kPYM50ziic/0.jpg" width="80" height="100"/>
+          <img src="http://img.youtube.com/vi/_kPYM50ziic/0.jpg" width="100" height="80"/>
     </td>
     <td>
          <h3><a href="https://www.youtube.com/watch?v=_kPYM50ziic">Aurianna Joy</a></h3>
@@ -59,7 +59,3 @@
     </tr>
 
 </table>
-
-[![](http://img.youtube.com/vi/_kPYM50ziic/0.jpg)]
-
-[![](http://img.youtube.com/vi/UyyjU8fzEYU/0.jpg)]
