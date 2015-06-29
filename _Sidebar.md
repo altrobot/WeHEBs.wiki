@@ -13,6 +13,7 @@
   * [Brain Gym](https://github.com/altrobot/WeHEBs/wiki/Brain-Gym)
 * [Altruism and Tech](https://github.com/altrobot/WeHEBs/wiki/Altruism)
   * [News](https://github.com/altrobot/WeHEBs/wiki/Altruism-News)
+  * [Education](https://github.com/altrobot/WeHEBs/wiki/Education)
 * [Spiritual Anecdotes](https://github.com/altrobot/WeHEBs/wiki/Spiritual-Anecdote)
 * [Energy Field](https://github.com/altrobot/WeHEBs/wiki/Energy-Field)
 * [Reincarnation](https://github.com/altrobot/WeHEBs/wiki/Reincarnation)
