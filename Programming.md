@@ -79,10 +79,8 @@ CMake options
    b. int * const p -> const는 *를 수식. 주소를 변경하지 못한다.
    c. const int * p -> 이와 같이 const가 제일 앞에 오면 경우 const는 기본형(int)을 수식하게 된다. -> 값을 변경하지 못한다.
  - 읽기 용도로 사용할 것이면 const  붙일 것.
- -
 7. Compiler 
  - compiler는 #define 문의 문제를 검출하지 못한다. #define은 전처리로 처리된 코드가 complier에 의해 처리된다. 따라서 compiler 에러 위치가 #define 으로 대치된 곳이면 #define 문을 손봐야 한다.
- -
 8. Modifier 우선순위
  - 연산자 우선순위를 따른다. 1. 후치 -> 2. 근치  
  - Pointer가 가리키는 것은 차순위 modifier 이다. 예) int * a[4]. 여기서 *가 가리키는 것은 *의 차순위인 int이다.
