@@ -2,7 +2,7 @@
 ![](http://wehebs.net/images/soul_exp.jpg)
 ***
 ### 시간은 존재하지 않는다. 다만 그렇게 생각할 뿐
-[](http://wehebs.net/images/no_time.jpg)
+![](http://wehebs.net/images/no_time.jpg)
 ***
 ### Be My Eyes
 [![](http://img.youtube.com/vi/Y7bxlR-MxxM/0.jpg)](https://www.youtube.com/watch?v=Y7bxlR-MxxM)
