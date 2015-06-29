@@ -78,7 +78,7 @@
           <img src="http://img.youtube.com/vi/F0xwWesxI4A/0.jpg" width="100" height="80"/>
     </td>
     <td>
-         <h3><a href="David-Wilcock>David Wilcock</a></h3>
+         <h3><a href="David-Wilcock">David Wilcock</a></h3>
          <p>비주류 과학. The Synchronicity Key.</p>
     </td>
     </tr>
