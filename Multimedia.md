@@ -67,7 +67,7 @@
           <img src="http://img.youtube.com/vi/_kPYM50ziic/0.jpg" width="100" height="80"/>
     </td>
     <td>
-         <h3>Aurianna Joy</h3>
+         <h3><a href="Aurianna-Joy">Aurianna Joy</a></h3>
          <p>정신세계를 개인 경험으로 설명. Ayahuasca 경험담</p>
     </td>
     </tr>
@@ -78,7 +78,7 @@
           <img src="http://img.youtube.com/vi/F0xwWesxI4A/0.jpg" width="100" height="80"/>
     </td>
     <td>
-         <h3>David Wilcock</h3>
+         <h3><a href="David-Wilcock>David Wilcock</a></h3>
          <p>비주류 과학. The Synchronicity Key.</p>
     </td>
     </tr>
@@ -89,7 +89,7 @@
           <img src="http://img.youtube.com/vi/xesn6DXbvWE/0.jpg" width="100" height="80"/>
     </td>
     <td>
-         <h3>David Icke</h3>
+         <h3><a href="David-Icke">David Icke</a></h3>
          <p>과연 음모인가? 진실인가?</p>
     </td>
     </tr>
