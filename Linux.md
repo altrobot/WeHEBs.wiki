@@ -6,8 +6,8 @@
  - Embedded System 구성
     Boot loader (os loading) --> Kernel --> File System
     Linux 자체는 부팅 기능 없으므로, boot loader 필요.
-1. Cross Compiler 설치 (cross complie toolchain)
- - arm-gcc-3.4.4.tar.bz2 (알맞은 버전을 다운로드)
+1. Cross Compiler 설치 (cross complie toolchain)[source]
+ - arm-gcc-3.4.4.tar.bz2 (알맞은 버전을 다운로드) 
    참고: https://www.ailis.de/~k/archives/19-arm-cross-compiling-howto.html
  - 위 압축파일을 적당한 위치에 푼다. 예) /usr/local/arm
    $ mkdir /usr/local/arm
