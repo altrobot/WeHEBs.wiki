@@ -47,7 +47,16 @@
          <p>Will Kimbrough의 노래. 제목대로 모든 것은 사랑으로!</p>
     </td>
     </tr>
-
+    <tr>
+    <td>
+          <a href="http://www.thesonsofthelawofone.com/thesonsofthelawo.html">
+          <img src="http://www.thesonsofthelawofone.com/Resources/snapzproscreensn.jpeg" width="80" height="100"/>
+    </td>
+    <td>
+         <h3><a href="Law-of-One">The Sons of the Law of One</h3>
+         <p>The Sons of the Law of One Podcast</p>
+    </td>
+    </tr>
 </table>
 
 ### Youtube Channel
