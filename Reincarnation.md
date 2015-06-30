@@ -3,10 +3,11 @@
 
     <tr>
     <td>
+          <a href="전생">
           <img src="http://image.yes24.com/goods/17296526/L"/ width="100px">
     </td>
     <td>
-         <h3>당신, 전생에서 읽어드립니다</h3>
+         <h3><a href="전생">당신, 전생에서 읽어드립니다</a></h3>
          <p>전생은 필연적인 것</p>
     </td>
     </tr>
