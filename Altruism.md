@@ -31,7 +31,7 @@ The notion of altruism assumes that people can do things for others with no moti
           <img src="http://image.yes24.com/goods/6079652/L" width="100px"/>
     </td>
     <td>
-         <h3>이타주의자가 지배한다</h3>
+         <h3><a href="이타주의자가지배">이타주의자가 지배한다</a></h3>
          <p>The book description</p>
     </td>
     </tr>
