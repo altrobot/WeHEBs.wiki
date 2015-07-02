@@ -5,7 +5,7 @@ I am the first and only member for the moment, Non-Norm (난놈) 001.
 
 ### Projects
  - Spreading Feeling of Love Everywhere
- - Connecting one's Soul (by lowering one's frequency)
+ - Connecting to one's Soul (by lowering one's frequency)
  - Strengthening Imagination Power
  - Building Spiritual Society
  - Economically Independent Living
