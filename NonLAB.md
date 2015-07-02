@@ -18,7 +18,7 @@ I am the first and only member for the moment, Non-Norm (난놈) 001.
           <img src="http://image.yes24.com/goods/15023296/L" width="80" height="100"/>
     </td>
     <td>
-         <h3>자본주의를 넘어</h3>
+         <h3><a href="자본주의를-넘어">자본주의를 넘어</a></h3>
          <p>사카르가 전하는 인류가 나아갈 길</p>
     </td>
     </tr>
