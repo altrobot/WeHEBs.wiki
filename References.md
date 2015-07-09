@@ -64,7 +64,7 @@
           <img src="http://image.yes24.com/goods/8930515/L" width="80"/>
     </td>
     <td>
-         <h3>철학의 발견</h3>
+         <h3><a href="철학의-발견">철학의 발견</a></h3>
          <p>일반인을 위한 삶을 다시 보기</p>
     </td>
     </tr>
