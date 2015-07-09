@@ -61,6 +61,7 @@
     </tr>
     <tr>
     <td>
+          <a href="철학의-발견">
           <img src="http://image.yes24.com/goods/8930515/L" width="80"/>
     </td>
     <td>
