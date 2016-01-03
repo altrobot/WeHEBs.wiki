@@ -36,8 +36,3 @@
 * [Politics](https://github.com/altrobot/WeHEBs/wiki/Politics)
   * [노무현](https://github.com/altrobot/WeHEBs/wiki/Roh-Moo-Hyun)
 * [Misc](https://github.com/altrobot/WeHEBs/wiki/Misc)
-
-***
-* [Robots](https://github.com/altrobot/WeHEBs/wiki/Robots)
-  * [Programming](https://github.com/altrobot/WeHEBs/wiki/Programming)
-  * [Linux](https://github.com/altrobot/WeHEBs/wiki/Linux)
